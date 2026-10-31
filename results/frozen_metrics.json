@@ -1,0 +1,125 @@
+{
+  "provenance": "Original exploratory run; one seed, 128x128. These are not independent rerun results.",
+  "nh20": {
+    "A_N1": {
+      "validation": {
+        "psnr": 12.983418724501878,
+        "ssim": 0.47934325933456423
+      },
+      "test": {
+        "psnr": 14.022647639728387,
+        "ssim": 0.4272461771965027
+      }
+    },
+    "B_N3": {
+      "validation": {
+        "psnr": 13.681609844893373,
+        "ssim": 0.5341545730829239
+      },
+      "test": {
+        "psnr": 14.89758000113532,
+        "ssim": 0.4990203619003296
+      }
+    },
+    "PureGT": {
+      "validation": {
+        "psnr": 17.63772625957538,
+        "ssim": 0.7035240769386292
+      },
+      "test": {
+        "psnr": 18.626638323559497,
+        "ssim": 0.6976121187210083
+      }
+    },
+    "DistillLPIPS": {
+      "validation": {
+        "psnr": 16.302613230986122,
+        "ssim": 0.679196435213089
+      },
+      "test": {
+        "psnr": 18.396606045445985,
+        "ssim": 0.6822584748268128
+      }
+    }
+  },
+  "nh21": {
+    "A_N1": {
+      "psnr": 14.206994265172034,
+      "ssim": 0.5874586522579193
+    },
+    "B_N3": {
+      "psnr": 15.154635699287983,
+      "ssim": 0.6246246933937073
+    },
+    "DistillLPIPS_N1": {
+      "psnr": 18.41866947843143,
+      "ssim": 0.7766644716262817
+    },
+    "PureGT_N1": {
+      "psnr": 18.933266052039034,
+      "ssim": 0.7766816735267639
+    }
+  },
+  "rtts_10": {
+    "A_N1": {
+      "fade": 0.36277778018217754,
+      "brisque": 20.324604621873497
+    },
+    "B_N3": {
+      "fade": 0.39267454949227876,
+      "brisque": 20.10674187832293
+    },
+    "DistillLPIPS_N1": {
+      "fade": 0.37442991916185636,
+      "brisque": 25.187635235738668
+    },
+    "PureGT_N1": {
+      "fade": 0.3502300838795986,
+      "brisque": 26.258778217522984
+    }
+  },
+  "rtts_first_5_clahe": {
+    "A_N1": {
+      "n": 5,
+      "fade_mean": 0.29484125078380624,
+      "brisque_mean": 20.307922580896225
+    },
+    "B_N3": {
+      "n": 5,
+      "fade_mean": 0.32273297822226793,
+      "brisque_mean": 19.88356986863011
+    },
+    "DistillLPIPS_N1": {
+      "n": 5,
+      "fade_mean": 0.3135773914444821,
+      "brisque_mean": 29.336144279612125
+    },
+    "PureGT_N1": {
+      "n": 5,
+      "fade_mean": 0.2837235696264647,
+      "brisque_mean": 31.040720913766126
+    },
+    "PureGT_CLAHE": {
+      "n": 5,
+      "fade_mean": 0.202065789837263,
+      "brisque_mean": 43.106645835965466
+    },
+    "paired_clahe_vs_pure": {
+      "fade": {
+        "lower_count": 5,
+        "mean_delta": -0.08165777978920172
+      },
+      "brisque": {
+        "lower_count": 0,
+        "mean_delta": 12.065924922199338
+      }
+    }
+  },
+  "caveats": [
+    "NH21 differs from Dense-Haze",
+    "RTTS 10 nonrandom, NH21 5 fixed",
+    "128x128, single seed",
+    "checkpoint exposure and scene independence unverified",
+    "FADE/BRISQUE no-reference proxies, python implementations"
+  ]
+}

@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.pth
+*.pt
+*.npy
+*.npz
+*.png
+*.jpg
+*.jpeg
+*.zip
+manifests/
+outputs/
+teacher/

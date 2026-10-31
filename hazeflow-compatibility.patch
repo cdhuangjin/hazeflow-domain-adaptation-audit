@@ -1,0 +1,16 @@
+diff --git a/models/up_or_down_sampling.py b/models/up_or_down_sampling.py
+index a5d0fef..e3466e9 100644
+--- a/models/up_or_down_sampling.py
++++ b/models/up_or_down_sampling.py
+@@ -7,7 +7,10 @@ import torch.nn as nn
+ import torch
+ import torch.nn.functional as F
+ import numpy as np
+-from op import upfirdn2d
++def upfirdn2d(*args, **kwargs):
++  # The released HazeFlow config has fir=False: do not compile unused CUDA ops.
++  from op import upfirdn2d as implementation
++  return implementation(*args, **kwargs)
+ 
+ 
+ # Function ported from StyleGAN2
