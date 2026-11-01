@@ -1,0 +1,289 @@
+{
+  "results": {
+    "val": {
+      "baseline_n1": {
+        "count": 10,
+        "mean": {
+          "psnr": 13.350028397158411,
+          "ssim": 0.5417243808507919
+        },
+        "seed_std": null,
+        "note": "fixed pretrained weights, no seed variability"
+      },
+      "baseline_n3": {
+        "count": 10,
+        "mean": {
+          "psnr": 14.068451413055826,
+          "ssim": 0.5853102177381515
+        },
+        "seed_std": null,
+        "note": "fixed pretrained weights, no seed variability"
+      },
+      "pure": {
+        "count": 10,
+        "per_seed": {
+          "17": {
+            "psnr": 18.371475474030976,
+            "ssim": 0.7353991985321044
+          },
+          "42": {
+            "psnr": 18.484672348150333,
+            "ssim": 0.7346223652362823
+          },
+          "2026": {
+            "psnr": 18.086716001485293,
+            "ssim": 0.7308373332023621
+          }
+        },
+        "mean": {
+          "psnr": 18.3142879412222,
+          "ssim": 0.733619632323583
+        },
+        "seed_std": {
+          "psnr": 0.20504907679458728,
+          "ssim": 0.002440647207675501
+        }
+      },
+      "distill": {
+        "count": 10,
+        "per_seed": {
+          "17": {
+            "psnr": 16.973926452838786,
+            "ssim": 0.7135968625545501
+          },
+          "42": {
+            "psnr": 16.966766947258982,
+            "ssim": 0.7119925200939179
+          },
+          "2026": {
+            "psnr": 16.91440237147693,
+            "ssim": 0.712691742181778
+          }
+        },
+        "mean": {
+          "psnr": 16.9516985905249,
+          "ssim": 0.7127603749434154
+        },
+        "seed_std": {
+          "psnr": 0.03249723982882936,
+          "ssim": 0.000804370265937491
+        }
+      }
+    },
+    "test": {
+      "baseline_n1": {
+        "count": 5,
+        "mean": {
+          "psnr": 14.02673899942722,
+          "ssim": 0.5038752019405365
+        },
+        "seed_std": null,
+        "note": "fixed pretrained weights, no seed variability"
+      },
+      "baseline_n3": {
+        "count": 5,
+        "mean": {
+          "psnr": 15.532040924865242,
+          "ssim": 0.5879298448562622
+        },
+        "seed_std": null,
+        "note": "fixed pretrained weights, no seed variability"
+      },
+      "pure": {
+        "count": 5,
+        "per_seed": {
+          "17": {
+            "psnr": 19.600666391743392,
+            "ssim": 0.7441970586776734
+          },
+          "42": {
+            "psnr": 19.581206871565712,
+            "ssim": 0.7432653546333313
+          },
+          "2026": {
+            "psnr": 19.539625134082335,
+            "ssim": 0.7430442452430726
+          }
+        },
+        "mean": {
+          "psnr": 19.57383279913048,
+          "ssim": 0.7435022195180258
+        },
+        "seed_std": {
+          "psnr": 0.03118158899769072,
+          "ssim": 0.0006118197724412154
+        }
+      },
+      "distill": {
+        "count": 5,
+        "per_seed": {
+          "17": {
+            "psnr": 19.091344269422546,
+            "ssim": 0.7302483797073365
+          },
+          "42": {
+            "psnr": 19.04036923740515,
+            "ssim": 0.7280776500701904
+          },
+          "2026": {
+            "psnr": 18.971352807802628,
+            "ssim": 0.7292378664016723
+          }
+        },
+        "mean": {
+          "psnr": 19.03435543821011,
+          "ssim": 0.7291879653930664
+        },
+        "seed_std": {
+          "psnr": 0.06022135876074029,
+          "ssim": 0.0010862248258951554
+        }
+      }
+    },
+    "nh21": {
+      "baseline_n1": {
+        "count": 5,
+        "mean": {
+          "psnr": 14.044472115501673,
+          "ssim": 0.6633803129196167
+        },
+        "seed_std": null,
+        "note": "fixed pretrained weights, no seed variability"
+      },
+      "baseline_n3": {
+        "count": 5,
+        "mean": {
+          "psnr": 15.472243521227432,
+          "ssim": 0.700568675994873
+        },
+        "seed_std": null,
+        "note": "fixed pretrained weights, no seed variability"
+      },
+      "pure": {
+        "count": 5,
+        "per_seed": {
+          "17": {
+            "psnr": 19.13167800087665,
+            "ssim": 0.8001907110214234
+          },
+          "42": {
+            "psnr": 19.191690408971294,
+            "ssim": 0.8025960206985474
+          },
+          "2026": {
+            "psnr": 19.04554421655561,
+            "ssim": 0.8028393507003784
+          }
+        },
+        "mean": {
+          "psnr": 19.12297087546785,
+          "ssim": 0.801875360806783
+        },
+        "seed_std": {
+          "psnr": 0.07346113199552559,
+          "ssim": 0.001464013677167017
+        }
+      },
+      "distill": {
+        "count": 5,
+        "per_seed": {
+          "17": {
+            "psnr": 19.00154101675545,
+            "ssim": 0.8072409629821777
+          },
+          "42": {
+            "psnr": 19.114819216509396,
+            "ssim": 0.8083635210990906
+          },
+          "2026": {
+            "psnr": 18.950987129118424,
+            "ssim": 0.8073231697082519
+          }
+        },
+        "mean": {
+          "psnr": 19.022449120794423,
+          "ssim": 0.8076425512631734
+        },
+        "seed_std": {
+          "psnr": 0.08389338368190409,
+          "ssim": 0.0006257296658140779
+        }
+      }
+    },
+    "rtts512": {
+      "baseline_n1": {
+        "count": 10,
+        "mean": {
+          "fade": 0.5188954107069466,
+          "brisque": 12.057142872897277
+        },
+        "seed_std": null
+      },
+      "baseline_n3": {
+        "count": 10,
+        "mean": {
+          "fade": 0.594025600501024,
+          "brisque": 13.58702292950348
+        },
+        "seed_std": null
+      },
+      "pure": {
+        "count": 10,
+        "per_seed": {
+          "17": {
+            "fade": 0.42886640772878104,
+            "brisque": 18.371453827124235
+          },
+          "42": {
+            "fade": 0.4395448858075131,
+            "brisque": 18.14621964917614
+          },
+          "2026": {
+            "fade": 0.44084606049246355,
+            "brisque": 18.075643026845153
+          }
+        },
+        "mean": {
+          "fade": 0.4364191180095859,
+          "brisque": 18.197772167715176
+        },
+        "seed_std": {
+          "fade": 0.006573114811831644,
+          "brisque": 0.1544967767179172
+        }
+      },
+      "distill": {
+        "count": 10,
+        "per_seed": {
+          "17": {
+            "fade": 0.4756793386289261,
+            "brisque": 19.44427331809847
+          },
+          "42": {
+            "fade": 0.48422480953953445,
+            "brisque": 19.3714557479031
+          },
+          "2026": {
+            "fade": 0.47492224425998864,
+            "brisque": 19.144951651463778
+          }
+        },
+        "mean": {
+          "fade": 0.4782754641428164,
+          "brisque": 19.320226905821784
+        },
+        "seed_std": {
+          "fade": 0.005166171789435286,
+          "brisque": 0.15609824062104902
+        }
+      }
+    }
+  },
+  "std_definition": "sample SD of per-seed image-mean scores, n=3",
+  "limitations": [
+    "same previously explored test sets",
+    "256 paired evaluation and 512x512 RTTS; not native resolution",
+    "single pretrained checkpoint with unverified data exposure",
+    "no-reference RTTS metrics are not proof of color or perceptual quality"
+  ]
+}

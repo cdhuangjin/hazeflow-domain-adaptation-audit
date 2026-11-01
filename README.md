@@ -10,7 +10,7 @@ Research code and frozen **aggregate** results for a small exploratory compariso
 - Official checkpoint: use the download linked by the upstream README. SHA-256: `c9cbc3cf5bff8a2fbcfcb04cc4a2e26c0f412d34b3c9161b51ff7bf711e5ca68`. Original checkpoint training-data exposure is not established.
 - NH-HAZE 2020: the PHATNet-author redistribution, with custom IDs 01–40 for supervised fine-tuning, 41–50 for internal validation and test-directory IDs 51–55 for exploratory evaluation. Source: [PHATNet](https://github.com/pp00704831/PHATNet). The custom 40/10 split is not the original challenge split; test images were repeatedly examined during development.
 - NH-HAZE 2021: the same redistribution, fixed IDs 041–045. RTTS: `fuhao7i/RTTS` snapshot `6f5aaf4031975a6016157f144e5b373a8ba6f392`, lexicographic first ten filenames. `results/input_hashes.json` records file identities without machine-specific paths. Dataset permissions and licenses are controlled by their respective providers. No data are redistributed here.
-- A single seed (`17`), 128×128 inputs, 400 training steps, batch size one, Adam `1e-5`, gradient clipping at 1, full-parameter updates, and identical epoch-wise sample order. Exact input identities and software/hardware differences matter.
+- The initial pilot used seed `17` and 128×128 inputs. A follow-up used 256×256 training and paired evaluation with seeds `17`, `42`, and `2026`, and evaluated RTTS at 512×512. Both used 400 training steps, batch size one, Adam `1e-5`, gradient clipping at 1, full-parameter updates, and matched sample order within each seed. Exact input identities and software/hardware differences matter.
 - GT-only objective: `0.5*MSE(student,GT) + 0.1*LPIPS_VGG(student,GT)`. Distilled objective: the same GT objective plus `0.5*MSE(student,teacher_N3)`. The teacher supplies its final output only; intermediate trajectories are not supervised. Both recipes use paired clean GT.
 - `results/frozen_metrics.json` records original aggregate observations, not rerun claims. Sample sizes are small; test images were previously examined; BRISQUE/FADE are no-reference proxy metrics and use Python implementations.
 
@@ -88,6 +88,35 @@ python clahe_eval.py --input "$WORK/eval_rtts_pure" --output "$WORK/eval_rtts_pu
 The CLAHE command only processes RTTS IDs 0–4 and writes separate outputs. Histogram clipping is not a guarantee of limited image contrast or improved color. The five-image and ten-image averages are different samples. No-reference scores do not prove over-enhancement or perceptual quality.
 
 ## Status, citation and licenses
+
+### Three-seed, multi-resolution follow-up
+
+`study_multires.py` is the code used for the 256/512 follow-up. It uses the same manifest preparation syntax as `study.py`, supports the `--size` and `--seed` flags, and automatically resumes an interrupted training run from `checkpoint_latest.pth` when the saved configuration matches. Model checkpoint and teacher-cache files must remain outside this repository. The original shared-GPU runs experienced cuDNN errors; affected runs resumed from their saved checkpoints. See `results/multi256_summary.json` for aggregate results. Its standard deviations are sample standard deviations across **three seed-specific image means**, not image-to-image deviations. Fixed pretrained baselines were run once and have no seed standard deviation. All three paired test subsets had already been examined in earlier experiments.
+
+After preparing the manifests as above, the following POSIX shell commands generate the float32 teacher cache and the six 256-pixel models:
+
+```bash
+python study_multires.py teacher --hazeflow-code "$HF" --weights "$WEIGHTS" --manifest "$WORK/train.json" --output "$WORK/teacher256" --size 256
+for seed in 17 42 2026; do
+  python study_multires.py train --hazeflow-code "$HF" --weights "$WEIGHTS" --manifest "$WORK/train.json" --output "$WORK/pure256_s$seed" --size 256 --seed "$seed" --recipe pure
+  python study_multires.py train --hazeflow-code "$HF" --weights "$WEIGHTS" --manifest "$WORK/train.json" --output "$WORK/distill256_s$seed" --size 256 --seed "$seed" --recipe distill --teacher-dir "$WORK/teacher256"
+done
+```
+
+Evaluate each fixed baseline once, and each adapted model at its corresponding seed. Replace `val` in the following with `test` or `nh21` for the other paired subsets:
+
+```bash
+for steps in 1 3; do
+  python study_multires.py eval --hazeflow-code "$HF" --weights "$WEIGHTS" --manifest "$WORK/val.json" --output "$WORK/val_n$steps" --size 256 --steps "$steps"
+done
+for seed in 17 42 2026; do
+  for recipe in pure distill; do
+    python study_multires.py eval --hazeflow-code "$HF" --weights "$WEIGHTS" --manifest "$WORK/val.json" --output "$WORK/val_${recipe}_s$seed" --size 256 --seed "$seed" --steps 1 --model "$WORK/${recipe}256_s$seed/model_final.pth"
+  done
+done
+```
+
+For RTTS, change the input manifest to `$WORK/rtts.json`, set `--size 512 --no-reference --brisque-model-dir "$BRISQUE_DIR"`, and use distinct output directories. These are square-resized inputs, not native-resolution evaluations. The exact 256/512 pipeline has been audited for the archived local run; a clean-environment end-to-end rerun remains unverified. Non-reference results do not directly establish visual quality, color accuracy, or a causal mechanism.
 
 No paper has been published, and no trained weights or image archive have been released in this repository. A citation will be added if a manuscript becomes public. Cite the [HazeFlow paper](https://openaccess.thecvf.com/content/ICCV2025/papers/Shin_HazeFlow_Revisit_Haze_Physical_Model_as_ODE_and_Non-Homogeneous_Haze_ICCV_2025_paper.pdf) and original dataset sources where appropriate.
 
