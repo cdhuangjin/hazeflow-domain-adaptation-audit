@@ -1,0 +1,15 @@
+# RTTS scale comparison and five-step teacher protocol
+
+The two jobs use the study's official HazeFlow checkout and the SHA-256-verified EMA weights. Both use FP32 and the upstream ASM multistep sampler, including a fresh DCP estimate and [0,1] clipping at each step. Seven encoder resolutions give six 2× downsamplings. Native RGB inputs are extended on the right and bottom with REFLECT_101 to the next multiple of 64; every metric uses the original image extent after cropping. No resizing or tiling is applied for the native condition. Peak allocated GPU bytes cover PyTorch allocations on the process. They exclude other processes, CUDA context allocations and driver-managed buffers.
+
+For the five-step condition, all 20 paired images use area resizing to 256×256. Ten unpaired RTTS images use 512×512. Paired PSNR and SSIM use float RGB outputs. FADE and BRISQUE use rounded uint8 RGB. Whole-image saturation uses the OpenCV floating-point HSV transform on the same rounded image, with S on [0,1]. N=1 and N=5 latency measurements include synchronized sampling and DCP, and exclude weights, image loading and metrics. One warm-up per step count is discarded for each image subset. Timed order alternates with image ID. Ratios use summed five-step time divided by summed one-step time for the same images. Hardware contention and thermal changes affect this single-device timing.
+
+Archived 512×512 model scores share the native run's exact input identities and model checkpoints. The 128×128 pilot used one seed and separately trained 128×128 students; comparisons involving those students combine a training and evaluation change. Original fixed EMA weights are common to all scales. Adapted means summarize per-run ten-image averages; SD is the sample standard deviation across three trained seeds for 512 and native. No dataset sampling interval is inferred.
+
+The local CLI uses verified study archive defaults. To run it outside the original tree, set HAZEFLOW_R1_EXPERIMENTS (output root), HAZEFLOW_STUDY_MODULE_DIR (contains study_multires.py), HAZEFLOW_MULTI (archived 256-trained checkpoints, 512 scores/PNGs and summary.json), HAZEFLOW_MANIFEST_DIR (val.json, test.json, nh21.json), HAZEFLOW_RTTS_MANIFEST, HAZEFLOW_CODE, HAZEFLOW_WEIGHTS, and HAZEFLOW_PILOT (the original 128 score JSONs and PNGs). These inputs are user-provided. Relative paths below are from the original distill study directory.
+
+    ../../.venv/Scripts/python.exe -u imaging_science_20261204_r1/experiments/teacher_n5/r1_inference.py teacher_n5
+    ../../.venv/Scripts/python.exe -u imaging_science_20261204_r1/experiments/teacher_n5/r1_inference.py native
+    ../../.venv/Scripts/python.exe imaging_science_20261204_r1/experiments/native/verify_bc.py
+
+Each image has an output PNG and a companion JSON containing its identity, input and checkpoint hashes, source dimensions, padding, device allocation measurements, sampling time, and observed scores. Archives prepared for redistribution can omit third-party imagery.

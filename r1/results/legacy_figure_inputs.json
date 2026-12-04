@@ -1,0 +1,303 @@
+{
+  "figure_nh20.png": {
+    "cell_wh": [
+      256,
+      256
+    ],
+    "header": 32,
+    "header_inset": 8,
+    "id_inset": 6,
+    "crop": null,
+    "rows": [
+      {
+        "label": "NH20 51",
+        "tiles": [
+          {
+            "root": "nh20",
+            "path": "test/haze/51_hazy.png",
+            "sha256": "0488efea8dca59c4622af4e00b02e831f9cfb20b9612671ebbdaa44ac040b991",
+            "resize": 128
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/51_A_N1.png",
+            "sha256": "dbe4ca7a30d27955b614a6e9286c1ac3667c18a161761df721f32d285bdf7baa",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/51_B_N3.png",
+            "sha256": "b501861680da9a0d6d57824e6974fe19a84227e98db73b30e3a4a61401758554",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/51_DistillLPIPS_N1.png",
+            "sha256": "0e6a9d0ebb6c199386c132d2ca386ea26b9bc3db5f6ea6a630c395195110e64e",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/51_PureGT_N1.png",
+            "sha256": "b1979901b6e256f474aee7fb22841b542445d29c3c0e94d50d36e69540083d67",
+            "resize": null
+          },
+          {
+            "root": "nh20",
+            "path": "test/gt/51_GT.png",
+            "sha256": "5706022fa208a6561872fc18b708b088012dfee5164abecf1a8075bb5f1356a8",
+            "resize": 128
+          }
+        ]
+      },
+      {
+        "label": "NH20 53",
+        "tiles": [
+          {
+            "root": "nh20",
+            "path": "test/haze/53_hazy.png",
+            "sha256": "2172bef1ad6d91bcb05b7ab1c65c8024493870ef63d3b876d895a2eb745b99e6",
+            "resize": 128
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/53_A_N1.png",
+            "sha256": "b5ede9af1427b9d15386f3938c39a8e8afd00b2c472fc3c6656b0e6ae692b391",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/53_B_N3.png",
+            "sha256": "8a893fb25d517bc46b095780a8c5ffcbd34ae29c3813b78061fb5c36f6dc4e0e",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/53_DistillLPIPS_N1.png",
+            "sha256": "516ab027eb06e078ee1069c2977a5d333030faf55ddc6f1ea4ef0bd5f8ea3318",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "NH20_test/outputs/53_PureGT_N1.png",
+            "sha256": "fc2d15594d3b6821364c34e5deaed5f8ad52e11f67bb72e493968860ba68d2a7",
+            "resize": null
+          },
+          {
+            "root": "nh20",
+            "path": "test/gt/53_GT.png",
+            "sha256": "6db0769d56babd7d5711f20c034c1c174387c45e007011bdfcd2c15f3c029bd3",
+            "resize": 128
+          }
+        ]
+      }
+    ],
+    "columns": [
+      "Input",
+      "Official N=1",
+      "Official N=3",
+      "Distill N=1",
+      "Pure-GT N=1",
+      "Ground truth"
+    ]
+  },
+  "figure_rtts.png": {
+    "cell_wh": [
+      256,
+      256
+    ],
+    "header": 32,
+    "header_inset": 8,
+    "id_inset": 6,
+    "crop": null,
+    "rows": [
+      {
+        "label": "RTTS 00",
+        "tiles": [
+          {
+            "root": "rtts",
+            "path": "AM_Bing_211.png",
+            "sha256": "39138233d16c1e61d062d90dd62615298b6f7fb2d7a5cf99ba4e2465a6644dfe",
+            "resize": 128
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_A_N1.png",
+            "sha256": "4a8dfcc42f3bb3005ea0f8ba5b34536b97356f2a99a2934b20b5b4ec049545a2",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_B_N3.png",
+            "sha256": "2f041b08d448ea78b1f13f379a62179c411fea31bd69ee02cb12ea9c0080413d",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_DistillLPIPS_N1.png",
+            "sha256": "60c16f2f5aaf856f2e3582ce1a7e940160a8033bd025bea5250663f59e7bb9c3",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_PureGT_N1.png",
+            "sha256": "19d2f64e436a015ab0e9b1ad2f80be2824d63ed49b4194e0e4e718cf949732d5",
+            "resize": null
+          },
+          null
+        ]
+      },
+      {
+        "label": "RTTS 03",
+        "tiles": [
+          {
+            "root": "rtts",
+            "path": "AM_Bing_229.png",
+            "sha256": "af4d4aeb6007be47361a0b26ecb1a42d0bdbb952572b1b04dfa71a0b2d442745",
+            "resize": 128
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_A_N1.png",
+            "sha256": "6a72f4a089fb62da0ed9dc2b21db027dcf0311053546196c5644187539f3dfff",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_B_N3.png",
+            "sha256": "53f5df703350c5134af78a71a10a0735da3e95fccdf19fc9bb2f48c72d78ce96",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_DistillLPIPS_N1.png",
+            "sha256": "4737f24dd5daeb136651ab5f2a4e36ff0ad4378c1f43619dfa4079d427c90a8a",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_PureGT_N1.png",
+            "sha256": "8443d0bda6f3beb1ddc9704f2141216ada87dc64cc5c23e18d0c5c646673cfcd",
+            "resize": null
+          },
+          null
+        ]
+      }
+    ],
+    "columns": [
+      "Input",
+      "Official N=1",
+      "Official N=3",
+      "Distill N=1",
+      "Pure-GT N=1",
+      "No GT"
+    ]
+  },
+  "figure_rtts_crop.png": {
+    "cell_wh": [
+      384,
+      192
+    ],
+    "header": 28,
+    "header_inset": 5,
+    "id_inset": 5,
+    "rows": [
+      {
+        "label": "RTTS 00: upper half",
+        "tiles": [
+          {
+            "root": "rtts",
+            "path": "AM_Bing_211.png",
+            "sha256": "39138233d16c1e61d062d90dd62615298b6f7fb2d7a5cf99ba4e2465a6644dfe",
+            "resize": 128
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_A_N1.png",
+            "sha256": "4a8dfcc42f3bb3005ea0f8ba5b34536b97356f2a99a2934b20b5b4ec049545a2",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_B_N3.png",
+            "sha256": "2f041b08d448ea78b1f13f379a62179c411fea31bd69ee02cb12ea9c0080413d",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_DistillLPIPS_N1.png",
+            "sha256": "60c16f2f5aaf856f2e3582ce1a7e940160a8033bd025bea5250663f59e7bb9c3",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/00_PureGT_N1.png",
+            "sha256": "19d2f64e436a015ab0e9b1ad2f80be2824d63ed49b4194e0e4e718cf949732d5",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/CLAHE/00_PureGT_CLAHE.png",
+            "sha256": "c4b0c79a7d22f8fe9dbdb17c40e1b36b5ecaba2dfb0720782d9dff4bae4d9f70",
+            "resize": null
+          }
+        ]
+      },
+      {
+        "label": "RTTS 03: upper half",
+        "tiles": [
+          {
+            "root": "rtts",
+            "path": "AM_Bing_229.png",
+            "sha256": "af4d4aeb6007be47361a0b26ecb1a42d0bdbb952572b1b04dfa71a0b2d442745",
+            "resize": 128
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_A_N1.png",
+            "sha256": "6a72f4a089fb62da0ed9dc2b21db027dcf0311053546196c5644187539f3dfff",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_B_N3.png",
+            "sha256": "53f5df703350c5134af78a71a10a0735da3e95fccdf19fc9bb2f48c72d78ce96",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_DistillLPIPS_N1.png",
+            "sha256": "4737f24dd5daeb136651ab5f2a4e36ff0ad4378c1f43619dfa4079d427c90a8a",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/outputs/03_PureGT_N1.png",
+            "sha256": "8443d0bda6f3beb1ddc9704f2141216ada87dc64cc5c23e18d0c5c646673cfcd",
+            "resize": null
+          },
+          {
+            "root": "legacy",
+            "path": "RTTS/CLAHE/03_PureGT_CLAHE.png",
+            "sha256": "add0bcb63ea1779ca8e56c66a9c2416ec11808888aead58955eb78e9594fb089",
+            "resize": null
+          }
+        ]
+      }
+    ],
+    "crop": [
+      0,
+      0,
+      128,
+      64
+    ],
+    "columns": [
+      "Input",
+      "Official N=1",
+      "Official N=3",
+      "Distill N=1",
+      "Pure-GT",
+      "Pure-GT + CLAHE"
+    ]
+  }
+}

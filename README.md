@@ -4,6 +4,12 @@ Research code and frozen **aggregate** results for a small exploratory compariso
 
 **Release status:** first public, path-portable research release. The original results were produced with separately archived research scripts. In the original local environment, this CLI passed input-hash checks, CPU single-image N=1 inference and N=3 teacher generation, one CPU optimization step for each training recipe, and the five-image CLAHE metric check. The CPU result on NH20 test image 51 was 13.689 dB versus 13.683 dB in the original GPU run, reflecting a small cross-device difference. A complete 400-step run and clean-environment installation have **not yet been independently validated**. Do not treat frozen metrics as independently reproduced until you rerun and audit them. This repository contains no dataset images, output images, teacher arrays, model weights, or author-specific filesystem paths.
 
+## R1 comparison materials
+
+The [R1 comparison archive](r1/comparison_outputs_r1.zip) contains the frozen data behind all manuscript figures and tables, the two quantitative figures, a SHA-256 inventory of the model outputs, and scripts for regenerating the figures and the additional experiments. See the [reproduction guide](r1/README.md) for the data, weights, commands and figure-to-file mapping. This revision adds a three-seed LPIPS coefficient sweep, a native-resolution comparison on ten RTTS images, a five-step teacher comparison and two 512-pixel visual risk cases.
+
+The public packet provides figure metrics, input identities and crop coordinates for the photographic comparisons. Recreate those panels locally from data and weights obtained under the original providers' terms. The companion archive of derived images remains with the authors for manuscript review. The new measurements were verified locally. A complete independent rerun remains to be validated.
+
 ## Study and provenance
 
 - Official upstream: [cloor/HazeFlow](https://github.com/cloor/HazeFlow), commit `1135342bb53a8daf86619aae4d4148677197a649`. The research environment applied `hazeflow-compatibility.patch` to defer loading an unused FIR CUDA operator. This patch is specific to the released `fir=False` configuration.

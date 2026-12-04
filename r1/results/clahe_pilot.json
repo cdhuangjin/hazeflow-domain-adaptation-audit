@@ -1,0 +1,37 @@
+{
+  "A_N1": {
+    "n": 5,
+    "fade_mean": 0.29484125078380624,
+    "brisque_mean": 20.307922580896225
+  },
+  "B_N3": {
+    "n": 5,
+    "fade_mean": 0.32273297822226793,
+    "brisque_mean": 19.88356986863011
+  },
+  "DistillLPIPS_N1": {
+    "n": 5,
+    "fade_mean": 0.3135773914444821,
+    "brisque_mean": 29.336144279612125
+  },
+  "PureGT_N1": {
+    "n": 5,
+    "fade_mean": 0.2837235696264647,
+    "brisque_mean": 31.040720913766126
+  },
+  "PureGT_CLAHE": {
+    "n": 5,
+    "fade_mean": 0.202065789837263,
+    "brisque_mean": 43.106645835965466
+  },
+  "paired_clahe_vs_pure": {
+    "fade": {
+      "lower_count": 5,
+      "mean_delta": -0.08165777978920172
+    },
+    "brisque": {
+      "lower_count": 0,
+      "mean_delta": 12.065924922199338
+    }
+  }
+}

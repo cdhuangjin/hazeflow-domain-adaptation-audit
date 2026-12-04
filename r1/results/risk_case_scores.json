@@ -1,0 +1,536 @@
+{
+  "size": [
+    512,
+    512
+  ],
+  "seed": 17,
+  "crop_coordinates": "x0, y0 inclusive; x1, y1 exclusive in resized-image pixels",
+  "selection": "Post hoc visual examples with lower FADE and higher BRISQUE for both adapted outputs versus Original N=1, and discernible differences in bright regions. These cases do not estimate the frequency of enhancement risk.",
+  "metrics": "FADE and BRISQUE on uint8 RGB; saturation is the image-wide OpenCV HSV float S mean.",
+  "cases": [
+    {
+      "id": 0,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 0.9213835896459492,
+            "brisque": 36.57490877509028,
+            "saturation": 0.09632740169763565
+          },
+          "source_sha256": "39138233d16c1e61d062d90dd62615298b6f7fb2d7a5cf99ba4e2465a6644dfe"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.2375456471916728,
+            "brisque": 29.356510969478876,
+            "saturation": 0.2127198576927185
+          },
+          "source_sha256": "0ba407ead9023133b8bbe2966739b482435aee6dd0a1f180b4154f0ae4b67312"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.35693248612637984,
+            "brisque": 31.53431894914749,
+            "saturation": 0.1387452930212021
+          },
+          "source_sha256": "0e713c60c9be0662b807c46ab132fd17b4dda24f9ab8cd25880071d40e0473eb"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.28560109175025566,
+            "brisque": 37.22815713857344,
+            "saturation": 0.22777745127677917
+          },
+          "source_sha256": "1fe213402edc737885b48dffa9a33a350549a7efbcd49aa82498f6d7091e8d2c"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.2264010522289109,
+            "brisque": 34.54709149757238,
+            "saturation": 0.3494061827659607
+          },
+          "source_sha256": "dcac4efca4c80b18b5329454c90b2b92ae31f8cad983a99a0064210c51f7df94"
+        }
+      },
+      "input_filename": "AM_Bing_211.png"
+    },
+    {
+      "id": 1,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 0.7064595503775012,
+            "brisque": 12.434934657267803,
+            "saturation": 0.043105803430080414
+          },
+          "source_sha256": "743f18ef96e4d54c3da206c5db74c98326762bb5b027670d1e4a733b1121e81d"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.24347581753067177,
+            "brisque": 17.547286926166834,
+            "saturation": 0.2654675245285034
+          },
+          "source_sha256": "461fc16ea1601f444ff100ffefd5dbe4fdce7a5ec16e26c83da28865d0e179f7"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.28575679490559713,
+            "brisque": 23.21559448014861,
+            "saturation": 0.194365993142128
+          },
+          "source_sha256": "16ac6959efff65230a2f9e8ea73a2e4c67583059f11c4307d242fae078bd75ce"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.26194234447697295,
+            "brisque": 27.558158782205027,
+            "saturation": 0.1411089152097702
+          },
+          "source_sha256": "f5108eb1996f4365a57a8ae4bd055cb3569afbb43f2fcfcf98ade830b17b01a3"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.20787786395196622,
+            "brisque": 27.910458609686856,
+            "saturation": 0.25667279958724976
+          },
+          "source_sha256": "c238a17533539bde6bcdfa3d4c5b6409016ab01400641cd1fd7ef88abb3c2a52"
+        }
+      },
+      "input_filename": "AM_Bing_217.png"
+    },
+    {
+      "id": 2,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 1.4949105342937927,
+            "brisque": 30.032463226049657,
+            "saturation": 0.04536564275622368
+          },
+          "source_sha256": "51cd604e9c7c886fe3f0fbf8efab7988a7fd91a9a3434a6215f136ce07fcd9a8"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.5050331026330175,
+            "brisque": 3.3940569134071836,
+            "saturation": 0.13712167739868164
+          },
+          "source_sha256": "7db33c2c7185aa0da42bc722f9fd26f856010f9035f9255a5d453ec0f2bc0d25"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.6614183376190915,
+            "brisque": 7.144938966247281,
+            "saturation": 0.09464769810438156
+          },
+          "source_sha256": "3e122391eb96ba22443033169f27e4c869363b20226ad776ab5db6bd5c5b851f"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.5005085782895501,
+            "brisque": 16.20766819569755,
+            "saturation": 0.1621170938014984
+          },
+          "source_sha256": "ccf99f1ce1f8ef1c361e6fa09095eb4e895dfdb07392fd2e81685549d116a5d9"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.4130965065702183,
+            "brisque": 14.046599661156023,
+            "saturation": 0.2387864738702774
+          },
+          "source_sha256": "21337cb62d18b6003c795f607474a9953c38d5e514fa9e4d62d99e96dd652881"
+        }
+      },
+      "input_filename": "AM_Bing_222.png"
+    },
+    {
+      "id": 3,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 1.2112458341215053,
+            "brisque": 20.649227929366788,
+            "saturation": 0.08599871397018433
+          },
+          "source_sha256": "af4d4aeb6007be47361a0b26ecb1a42d0bdbb952572b1b04dfa71a0b2d442745",
+          "crop_rgb_mean": [
+            226.35335286458334,
+            229.5814208984375,
+            233.26139322916666
+          ]
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.741511668306471,
+            "brisque": 0.9543122767738339,
+            "saturation": 0.15020751953125
+          },
+          "source_sha256": "3b29c63c27eb1ff68356d51e418903f1e991f36200d0674265c084a52af4369d",
+          "crop_rgb_mean": [
+            202.7939453125,
+            200.18558756510416,
+            227.61055501302084
+          ]
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.7419417969928163,
+            "brisque": 5.962845527870712,
+            "saturation": 0.14567288756370544
+          },
+          "source_sha256": "eb04dfefec2f152b18c8d4b943dab78a447abb9322d80fd4da08bd0ba99cf40a",
+          "crop_rgb_mean": [
+            203.947021484375,
+            198.68017578125,
+            224.89204915364584
+          ]
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.6297270915185507,
+            "brisque": 16.73405762189097,
+            "saturation": 0.1386028528213501
+          },
+          "source_sha256": "a9c412dd879314075e6f02d8a2ab39ffd48daf3badeaedc73559374fa132029a",
+          "crop_rgb_mean": [
+            196.2750244140625,
+            202.5457763671875,
+            211.20597330729166
+          ]
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.5791146491768259,
+            "brisque": 16.6858915098189,
+            "saturation": 0.1512473076581955
+          },
+          "source_sha256": "316f1e6c4825467aa85cd92b03c43c6d150fdc6bb00fee6d938005ae880ac94e",
+          "crop_rgb_mean": [
+            197.82279459635416,
+            203.52823893229166,
+            210.60970052083334
+          ]
+        }
+      },
+      "input_filename": "AM_Bing_229.png",
+      "crop_xyxy": [
+        255,
+        38,
+        447,
+        166
+      ],
+      "crop_description": "cloud bank"
+    },
+    {
+      "id": 4,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 0.2532095218474459,
+            "brisque": 22.72678734182179,
+            "saturation": 0.20935970544815063
+          },
+          "source_sha256": "c7dd079ec0787896db66f47a3eabed6c1fc9550b8c5167852170b28873136c4e"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.1792062098079017,
+            "brisque": 11.017040209035002,
+            "saturation": 0.28389546275138855
+          },
+          "source_sha256": "d4ce41f3e8c2b115bbfc1c5457160cdf3e2941809f523a6c3aa39756a7b0f960"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.18746901728752968,
+            "brisque": 12.431664275066368,
+            "saturation": 0.2711145877838135
+          },
+          "source_sha256": "4133fe5db94e07a500f6ad0ba71ecf668438337b8b685657fcafa2466456426e"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.17393950719423812,
+            "brisque": 17.68851699529816,
+            "saturation": 0.2733011245727539
+          },
+          "source_sha256": "47a1c1f6ad8a63765a77aca1f96ab16f43df4d7763e4c414e2de85d7a6c9f7aa"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.1598495928270159,
+            "brisque": 17.495478741961932,
+            "saturation": 0.3073667585849762
+          },
+          "source_sha256": "0f317e3d69036aa5162d5aabb338950905f67f2aa8d7b8799f632ce7a7a8f78d"
+        }
+      },
+      "input_filename": "AM_Bing_232.png"
+    },
+    {
+      "id": 5,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 0.9474076653642199,
+            "brisque": 22.70120598486639,
+            "saturation": 0.0
+          },
+          "source_sha256": "a8608aefb07eb5202b6815079eca5562ad21b7c82b26a2bba8c5aea8c2904691"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.5106166810677919,
+            "brisque": 23.643282183912305,
+            "saturation": 0.1527324616909027
+          },
+          "source_sha256": "cf6f5fa8e4b3fddc1c22e5784241fd2d095b747a6af3e6ea21f47eed7ad7fd69"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.6645724546431185,
+            "brisque": 19.950681434447887,
+            "saturation": 0.08356137573719025
+          },
+          "source_sha256": "30261745ce5f3ba475831877db13a95a3aa456fb46b19673bab966111a9a602a"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.5073439466979311,
+            "brisque": 13.415425587622593,
+            "saturation": 0.13255146145820618
+          },
+          "source_sha256": "fd2bf8c99f7ae4379b452c042d2f21ef642946a17fcbc51c455dbf319a496bb7"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.4501864118397215,
+            "brisque": 12.588987374748939,
+            "saturation": 0.20349189639091492
+          },
+          "source_sha256": "2fd9965d7e366dc73f3906e155e504957c5aaf3a16149bbccacf4a9529850eb6"
+        }
+      },
+      "input_filename": "AM_Bing_242.png"
+    },
+    {
+      "id": 6,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 1.7148885251572115,
+            "brisque": 24.124833996405158,
+            "saturation": 0.0
+          },
+          "source_sha256": "1cddb08bea9fd645c7963d2bf2ee8bc1d23074b060d615c3cc6635bd442da666"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 1.1964778155693345,
+            "brisque": 15.91918434134547,
+            "saturation": 0.12237077206373215
+          },
+          "source_sha256": "8a1a99ab25480e3a87388d0f412158f73f940b6abfbbc734d23349a7726efda9"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 1.3038113611848579,
+            "brisque": 10.147676601732854,
+            "saturation": 0.09399814903736115
+          },
+          "source_sha256": "76d85d1ddb4ca4293a2cb6ed05b4dffe6e71406115303ce03f89e61680dc71bd"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.9766284886143128,
+            "brisque": 10.824093003697925,
+            "saturation": 0.06717529892921448
+          },
+          "source_sha256": "b4c4231606dc8bb5a8e986ae27ae2618e24b521e8e3d158b96d799534859e92d"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.9190503144555549,
+            "brisque": 7.831975409061414,
+            "saturation": 0.09424113482236862
+          },
+          "source_sha256": "da163f9e7e534892792f4f7851e7cb3b8352788cd5ac94e75ec27947e7905fc4"
+        }
+      },
+      "input_filename": "AM_Bing_243.png"
+    },
+    {
+      "id": 7,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 1.0380081388150368,
+            "brisque": 31.994547555090065,
+            "saturation": 0.2318059206008911
+          },
+          "source_sha256": "fa9c24b0c8e40db548a6999c5c29ac330800cd00a0533d3930d650663c9f7f10"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.7030931353765107,
+            "brisque": -1.1686665375530367,
+            "saturation": 0.2590741515159607
+          },
+          "source_sha256": "58c53996229b5447ae2c4a5b0839e5af6d502d582a8368efc7932b50593ac2fc"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.7799649268913504,
+            "brisque": 4.436602253079144,
+            "saturation": 0.24372974038124084
+          },
+          "source_sha256": "289396b362056f4eac9c3d3071b642b22a4c7ec2e1893bf41b1164caa31c06b0"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.6774523843193041,
+            "brisque": 13.49019002345969,
+            "saturation": 0.27129849791526794
+          },
+          "source_sha256": "5f60cef24a353c394aa9ed8ea0a70dea9e68fbcd79a285c2713aab2993a75e57"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.6525328777000776,
+            "brisque": 13.177485003848886,
+            "saturation": 0.2962011694908142
+          },
+          "source_sha256": "4aaf6eb41c834539556ac602934678b65ca182954aa427171947d6c730963078"
+        }
+      },
+      "input_filename": "AM_Bing_274.png"
+    },
+    {
+      "id": 8,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 1.0371503223319762,
+            "brisque": 34.69481760232222,
+            "saturation": 0.2781422734260559
+          },
+          "source_sha256": "052eef6c2d9b85c4e091d0bf3f17d78e7dce6eb3cf2ddf6a20f1bd71aa6607c5",
+          "crop_rgb_mean": [
+            132.5150146484375,
+            156.54630533854166,
+            181.1763916015625
+          ]
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.27685648183742306,
+            "brisque": 13.1078335319323,
+            "saturation": 0.5100172758102417
+          },
+          "source_sha256": "028f89685c746a56e1248b5cfcab294009aefc176aac350071e1a8bf7056576c",
+          "crop_rgb_mean": [
+            103.119140625,
+            122.62150065104167,
+            182.75581868489584
+          ]
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.354215110068094,
+            "brisque": 10.813661389671978,
+            "saturation": 0.4406864643096924
+          },
+          "source_sha256": "bcce8c79bf22729a9f6e71a5a56a2c2742c8c78f8f8a9d846f8a956bcc290c47",
+          "crop_rgb_mean": [
+            111.024169921875,
+            130.559326171875,
+            189.19148763020834
+          ]
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.24722295108060316,
+            "brisque": 26.73794566239596,
+            "saturation": 0.38985496759414673
+          },
+          "source_sha256": "afd8d216461d72cae96fb50849eb3dd38030555a52b02b9e0a4c3555acc9c794",
+          "crop_rgb_mean": [
+            95.1693115234375,
+            126.59977213541667,
+            153.84757486979166
+          ]
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.21428348924312274,
+            "brisque": 25.28288404347606,
+            "saturation": 0.38361942768096924
+          },
+          "source_sha256": "e08b9f10ac689a8bf2d83c368680f96b43f3e07e7dde9226506a8b6a98b03549",
+          "crop_rgb_mean": [
+            89.15755208333333,
+            116.37263997395833,
+            135.3565673828125
+          ]
+        }
+      },
+      "input_filename": "AM_Bing_318.png",
+      "crop_xyxy": [
+        172,
+        71,
+        364,
+        199
+      ],
+      "crop_description": "skyline and reflections"
+    },
+    {
+      "id": 9,
+      "panels": {
+        "input": {
+          "scores": {
+            "fade": 0.7536863173085935,
+            "brisque": 18.517835800731262,
+            "saturation": 0.13186636567115784
+          },
+          "source_sha256": "ea38571dfc529d98e9e9039814ad76c4006b2ed6ca28669ef7d49ead0e1d5dad"
+        },
+        "baseline_n1": {
+          "scores": {
+            "fade": 0.5951375477486709,
+            "brisque": 6.80058791447297,
+            "saturation": 0.16003619134426117
+          },
+          "source_sha256": "cc02522528669aee6e730eecc9d96ae334ed4481c0613851f25e827a1f8aaad8"
+        },
+        "baseline_n3": {
+          "scores": {
+            "fade": 0.6041737192914042,
+            "brisque": 10.232245417621783,
+            "saturation": 0.15592226386070251
+          },
+          "source_sha256": "4eb7d8ef15bcdd1ad75f7ca76ad1498c804a18d68a0890d4c174252f5d0a9292"
+        },
+        "distill_s17": {
+          "scores": {
+            "fade": 0.49642700234754206,
+            "brisque": 14.558520170154878,
+            "saturation": 0.17279601097106934
+          },
+          "source_sha256": "08891383e2c1c0bcbe85bd54d14d15070c454d1f806f794acb29fba5759e8fa6"
+        },
+        "pure_s17": {
+          "scores": {
+            "fade": 0.4662713192943962,
+            "brisque": 14.147686419945643,
+            "saturation": 0.18855547904968262
+          },
+          "source_sha256": "ed3e68e5562eee7b0c0b07906be69e0cdb050ed21bbecbd2d58565ccf1551a96"
+        }
+      },
+      "input_filename": "AM_Bing_422.png"
+    }
+  ]
+}
