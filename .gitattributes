@@ -1,0 +1,2 @@
+# Preserve exact file bytes in r2/ so SHA256SUMS verification holds across OSes
+r2/** -text

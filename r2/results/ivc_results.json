@@ -1,0 +1,5767 @@
+{
+  "ties": 6,
+  "threshold": [
+    0.05,
+    0
+  ],
+  "primary": {
+    "cm": [
+      229,
+      166,
+      149,
+      150
+    ],
+    "pooled": {
+      "precision": 0.579746835443038,
+      "other": 0.4983277591973244,
+      "diff": 0.08141907624571354,
+      "accuracy": 0.5461095100864554,
+      "sensitivity": 0.6058201058201058,
+      "fpr": 0.5253164556962026,
+      "coverage": 0.569164265129683,
+      "ba": 0.5402518250619517,
+      "prevalence": 0.5446685878962536
+    },
+    "macro": {
+      "precision": 0.5314777732071849,
+      "other": 0.5484374466620984,
+      "diff": -0.02308857576175687,
+      "accuracy": 0.5469841269841269,
+      "sensitivity": 0.5747906971373252,
+      "fpr": 0.5159635793056846,
+      "coverage": 0.5687301587301588,
+      "ba": 0.5294135589158203,
+      "prevalence": 0.5451322751322751
+    },
+    "cities": {
+      "animal1-finchester.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": null,
+          "diff": null,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 1.0,
+          "fpr": 1.0,
+          "coverage": 1.0,
+          "ba": 0.5,
+          "prevalence": 0.6785714285714286
+        },
+        "n": {
+          "precision": 1,
+          "other": 0,
+          "diff": 0,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal1-finchester.png": {
+            "cm": [
+              19,
+              9,
+              0,
+              0
+            ],
+            "precision": 0.6785714285714286,
+            "other": null,
+            "diff": null,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 1.0,
+            "fpr": 1.0,
+            "coverage": 1.0,
+            "ba": 0.5,
+            "prevalence": 0.6785714285714286
+          }
+        }
+      },
+      "animal2-finchester.png": {
+        "means": {
+          "precision": 1.0,
+          "other": 0.5714285714285714,
+          "diff": 0.4285714285714286,
+          "accuracy": 0.8571428571428571,
+          "sensitivity": 0.84,
+          "fpr": 0.0,
+          "coverage": 0.75,
+          "ba": 0.9199999999999999,
+          "prevalence": 0.8928571428571429
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal2-finchester.png": {
+            "cm": [
+              21,
+              0,
+              4,
+              3
+            ],
+            "precision": 1.0,
+            "other": 0.5714285714285714,
+            "diff": 0.4285714285714286,
+            "accuracy": 0.8571428571428571,
+            "sensitivity": 0.84,
+            "fpr": 0.0,
+            "coverage": 0.75,
+            "ba": 0.9199999999999999,
+            "prevalence": 0.8928571428571429
+          }
+        }
+      },
+      "architecture1-Hekm.png": {
+        "means": {
+          "precision": 0.6190476190476191,
+          "other": 0.8571428571428571,
+          "diff": -0.23809523809523803,
+          "accuracy": 0.5,
+          "sensitivity": 0.6842105263157895,
+          "fpr": 0.8888888888888888,
+          "coverage": 0.75,
+          "ba": 0.39766081871345027,
+          "prevalence": 0.6785714285714286
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture1-Hekm.png": {
+            "cm": [
+              13,
+              8,
+              6,
+              1
+            ],
+            "precision": 0.6190476190476191,
+            "other": 0.8571428571428571,
+            "diff": -0.23809523809523803,
+            "accuracy": 0.5,
+            "sensitivity": 0.6842105263157895,
+            "fpr": 0.8888888888888888,
+            "coverage": 0.75,
+            "ba": 0.39766081871345027,
+            "prevalence": 0.6785714285714286
+          }
+        }
+      },
+      "architecture2-dailymail.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.75,
+          "diff": -0.25,
+          "accuracy": 0.4642857142857143,
+          "sensitivity": 0.8,
+          "fpr": 0.9230769230769231,
+          "coverage": 0.8571428571428571,
+          "ba": 0.43846153846153846,
+          "prevalence": 0.5357142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture2-dailymail.png": {
+            "cm": [
+              12,
+              12,
+              3,
+              1
+            ],
+            "precision": 0.5,
+            "other": 0.75,
+            "diff": -0.25,
+            "accuracy": 0.4642857142857143,
+            "sensitivity": 0.8,
+            "fpr": 0.9230769230769231,
+            "coverage": 0.8571428571428571,
+            "ba": 0.43846153846153846,
+            "prevalence": 0.5357142857142857
+          }
+        }
+      },
+      "architecture3-Tarel.png": {
+        "means": {
+          "precision": 0.5384615384615384,
+          "other": 0.7142857142857143,
+          "diff": -0.17582417582417587,
+          "accuracy": 0.4074074074074074,
+          "sensitivity": 0.4117647058823529,
+          "fpr": 0.6,
+          "coverage": 0.48148148148148145,
+          "ba": 0.4058823529411764,
+          "prevalence": 0.6296296296296297
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture3-Tarel.png": {
+            "cm": [
+              7,
+              6,
+              10,
+              4
+            ],
+            "precision": 0.5384615384615384,
+            "other": 0.7142857142857143,
+            "diff": -0.17582417582417587,
+            "accuracy": 0.4074074074074074,
+            "sensitivity": 0.4117647058823529,
+            "fpr": 0.6,
+            "coverage": 0.48148148148148145,
+            "ba": 0.4058823529411764,
+            "prevalence": 0.6296296296296297
+          }
+        }
+      },
+      "architecture4-Tangkt.png": {
+        "means": {
+          "precision": 0.2727272727272727,
+          "other": 0.4117647058823529,
+          "diff": -0.13903743315508021,
+          "accuracy": 0.4642857142857143,
+          "sensitivity": 0.3,
+          "fpr": 0.4444444444444444,
+          "coverage": 0.39285714285714285,
+          "ba": 0.4277777777777778,
+          "prevalence": 0.35714285714285715
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture4-Tangkt.png": {
+            "cm": [
+              3,
+              8,
+              7,
+              10
+            ],
+            "precision": 0.2727272727272727,
+            "other": 0.4117647058823529,
+            "diff": -0.13903743315508021,
+            "accuracy": 0.4642857142857143,
+            "sensitivity": 0.3,
+            "fpr": 0.4444444444444444,
+            "coverage": 0.39285714285714285,
+            "ba": 0.4277777777777778,
+            "prevalence": 0.35714285714285715
+          }
+        }
+      },
+      "human1-Tangkt.png": {
+        "means": {
+          "precision": 0.8636363636363636,
+          "other": 0.16666666666666666,
+          "diff": 0.696969696969697,
+          "accuracy": 0.8571428571428571,
+          "sensitivity": 0.95,
+          "fpr": 0.375,
+          "coverage": 0.7857142857142857,
+          "ba": 0.7875,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human1-Tangkt.png": {
+            "cm": [
+              19,
+              3,
+              1,
+              5
+            ],
+            "precision": 0.8636363636363636,
+            "other": 0.16666666666666666,
+            "diff": 0.696969696969697,
+            "accuracy": 0.8571428571428571,
+            "sensitivity": 0.95,
+            "fpr": 0.375,
+            "coverage": 0.7857142857142857,
+            "ba": 0.7875,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "human2-dzwww.png": {
+        "means": {
+          "precision": 0.0,
+          "other": 0.8,
+          "diff": -0.8,
+          "accuracy": 0.17857142857142858,
+          "sensitivity": 0.0,
+          "fpr": 0.375,
+          "coverage": 0.10714285714285714,
+          "ba": 0.3125,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human2-dzwww.png": {
+            "cm": [
+              0,
+              3,
+              20,
+              5
+            ],
+            "precision": 0.0,
+            "other": 0.8,
+            "diff": -0.8,
+            "accuracy": 0.17857142857142858,
+            "sensitivity": 0.0,
+            "fpr": 0.375,
+            "coverage": 0.10714285714285714,
+            "ba": 0.3125,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "human3-Tangkt.png": {
+        "means": {
+          "precision": 0.15384615384615385,
+          "other": 0.4,
+          "diff": -0.24615384615384617,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.25,
+          "fpr": 0.55,
+          "coverage": 0.4642857142857143,
+          "ba": 0.35,
+          "prevalence": 0.2857142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human3-Tangkt.png": {
+            "cm": [
+              2,
+              11,
+              6,
+              9
+            ],
+            "precision": 0.15384615384615385,
+            "other": 0.4,
+            "diff": -0.24615384615384617,
+            "accuracy": 0.39285714285714285,
+            "sensitivity": 0.25,
+            "fpr": 0.55,
+            "coverage": 0.4642857142857143,
+            "ba": 0.35,
+            "prevalence": 0.2857142857142857
+          }
+        }
+      },
+      "human4-onedayillflyaway.png": {
+        "means": {
+          "precision": 0.9411764705882353,
+          "other": 0.7,
+          "diff": 0.24117647058823533,
+          "accuracy": 0.7037037037037037,
+          "sensitivity": 0.6956521739130435,
+          "fpr": 0.25,
+          "coverage": 0.6296296296296297,
+          "ba": 0.7228260869565217,
+          "prevalence": 0.8518518518518519
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human4-onedayillflyaway.png": {
+            "cm": [
+              16,
+              1,
+              7,
+              3
+            ],
+            "precision": 0.9411764705882353,
+            "other": 0.7,
+            "diff": 0.24117647058823533,
+            "accuracy": 0.7037037037037037,
+            "sensitivity": 0.6956521739130435,
+            "fpr": 0.25,
+            "coverage": 0.6296296296296297,
+            "ba": 0.7228260869565217,
+            "prevalence": 0.8518518518518519
+          }
+        }
+      },
+      "landscape1-Hekm.png": {
+        "means": {
+          "precision": 0.5333333333333333,
+          "other": 0.3076923076923077,
+          "diff": 0.22564102564102562,
+          "accuracy": 0.6071428571428571,
+          "sensitivity": 0.6666666666666666,
+          "fpr": 0.4375,
+          "coverage": 0.5357142857142857,
+          "ba": 0.6145833333333333,
+          "prevalence": 0.42857142857142855
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape1-Hekm.png": {
+            "cm": [
+              8,
+              7,
+              4,
+              9
+            ],
+            "precision": 0.5333333333333333,
+            "other": 0.3076923076923077,
+            "diff": 0.22564102564102562,
+            "accuracy": 0.6071428571428571,
+            "sensitivity": 0.6666666666666666,
+            "fpr": 0.4375,
+            "coverage": 0.5357142857142857,
+            "ba": 0.6145833333333333,
+            "prevalence": 0.42857142857142855
+          }
+        }
+      },
+      "landscape2-Tangkt.png": {
+        "means": {
+          "precision": 0.875,
+          "other": 0.6666666666666666,
+          "diff": 0.20833333333333337,
+          "accuracy": 0.8148148148148148,
+          "sensitivity": 0.9130434782608695,
+          "fpr": 0.75,
+          "coverage": 0.8888888888888888,
+          "ba": 0.5815217391304348,
+          "prevalence": 0.8518518518518519
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape2-Tangkt.png": {
+            "cm": [
+              21,
+              3,
+              2,
+              1
+            ],
+            "precision": 0.875,
+            "other": 0.6666666666666666,
+            "diff": 0.20833333333333337,
+            "accuracy": 0.8148148148148148,
+            "sensitivity": 0.9130434782608695,
+            "fpr": 0.75,
+            "coverage": 0.8888888888888888,
+            "ba": 0.5815217391304348,
+            "prevalence": 0.8518518518518519
+          }
+        }
+      },
+      "landscape3-wordpress.png": {
+        "means": {
+          "precision": 0.6666666666666666,
+          "other": 0.7368421052631579,
+          "diff": -0.07017543859649122,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.3,
+          "fpr": 0.375,
+          "coverage": 0.32142857142857145,
+          "ba": 0.4625,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape3-wordpress.png": {
+            "cm": [
+              6,
+              3,
+              14,
+              5
+            ],
+            "precision": 0.6666666666666666,
+            "other": 0.7368421052631579,
+            "diff": -0.07017543859649122,
+            "accuracy": 0.39285714285714285,
+            "sensitivity": 0.3,
+            "fpr": 0.375,
+            "coverage": 0.32142857142857145,
+            "ba": 0.4625,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "night1-httpatmywindow.png": {
+        "means": {
+          "precision": 0.8,
+          "other": 0.23529411764705882,
+          "diff": 0.5647058823529412,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.6666666666666666,
+          "fpr": 0.13333333333333333,
+          "coverage": 0.37037037037037035,
+          "ba": 0.7666666666666666,
+          "prevalence": 0.4444444444444444
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night1-httpatmywindow.png": {
+            "cm": [
+              8,
+              2,
+              4,
+              13
+            ],
+            "precision": 0.8,
+            "other": 0.23529411764705882,
+            "diff": 0.5647058823529412,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.6666666666666666,
+            "fpr": 0.13333333333333333,
+            "coverage": 0.37037037037037035,
+            "ba": 0.7666666666666666,
+            "prevalence": 0.4444444444444444
+          }
+        }
+      },
+      "night2-conneva.png": {
+        "means": {
+          "precision": 0.9,
+          "other": 0.625,
+          "diff": 0.275,
+          "accuracy": 0.75,
+          "sensitivity": 0.782608695652174,
+          "fpr": 0.4,
+          "coverage": 0.7142857142857143,
+          "ba": 0.691304347826087,
+          "prevalence": 0.8214285714285714
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night2-conneva.png": {
+            "cm": [
+              18,
+              2,
+              5,
+              3
+            ],
+            "precision": 0.9,
+            "other": 0.625,
+            "diff": 0.275,
+            "accuracy": 0.75,
+            "sensitivity": 0.782608695652174,
+            "fpr": 0.4,
+            "coverage": 0.7142857142857143,
+            "ba": 0.691304347826087,
+            "prevalence": 0.8214285714285714
+          }
+        }
+      },
+      "night3-Hekm.png": {
+        "means": {
+          "precision": 0.058823529411764705,
+          "other": 0.7272727272727273,
+          "diff": -0.6684491978609626,
+          "accuracy": 0.14285714285714285,
+          "sensitivity": 0.1111111111111111,
+          "fpr": 0.8421052631578947,
+          "coverage": 0.6071428571428571,
+          "ba": 0.13450292397660824,
+          "prevalence": 0.32142857142857145
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night3-Hekm.png": {
+            "cm": [
+              1,
+              16,
+              8,
+              3
+            ],
+            "precision": 0.058823529411764705,
+            "other": 0.7272727272727273,
+            "diff": -0.6684491978609626,
+            "accuracy": 0.14285714285714285,
+            "sensitivity": 0.1111111111111111,
+            "fpr": 0.8421052631578947,
+            "coverage": 0.6071428571428571,
+            "ba": 0.13450292397660824,
+            "prevalence": 0.32142857142857145
+          }
+        }
+      },
+      "plant1-Hekm.png": {
+        "means": {
+          "precision": 0.32,
+          "other": 1.0,
+          "diff": -0.6799999999999999,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.7272727272727273,
+          "fpr": 1.0,
+          "coverage": 0.8928571428571429,
+          "ba": 0.36363636363636365,
+          "prevalence": 0.39285714285714285
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant1-Hekm.png": {
+            "cm": [
+              8,
+              17,
+              3,
+              0
+            ],
+            "precision": 0.32,
+            "other": 1.0,
+            "diff": -0.6799999999999999,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.7272727272727273,
+            "fpr": 1.0,
+            "coverage": 0.8928571428571429,
+            "ba": 0.36363636363636365,
+            "prevalence": 0.39285714285714285
+          }
+        }
+      },
+      "plant2-Kratz.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.7777777777777778,
+          "diff": -0.2777777777777778,
+          "accuracy": 0.4074074074074074,
+          "sensitivity": 0.5625,
+          "fpr": 0.8181818181818182,
+          "coverage": 0.6666666666666666,
+          "ba": 0.3721590909090909,
+          "prevalence": 0.5925925925925926
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant2-Kratz.png": {
+            "cm": [
+              9,
+              9,
+              7,
+              2
+            ],
+            "precision": 0.5,
+            "other": 0.7777777777777778,
+            "diff": -0.2777777777777778,
+            "accuracy": 0.4074074074074074,
+            "sensitivity": 0.5625,
+            "fpr": 0.8181818181818182,
+            "coverage": 0.6666666666666666,
+            "ba": 0.3721590909090909,
+            "prevalence": 0.5925925925925926
+          }
+        }
+      },
+      "plant3-Kratz.png": {
+        "means": {
+          "precision": 0.2,
+          "other": 0.5,
+          "diff": -0.3,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.5,
+          "fpr": 0.8,
+          "coverage": 0.7142857142857143,
+          "ba": 0.35,
+          "prevalence": 0.2857142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant3-Kratz.png": {
+            "cm": [
+              4,
+              16,
+              4,
+              4
+            ],
+            "precision": 0.2,
+            "other": 0.5,
+            "diff": -0.3,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.5,
+            "fpr": 0.8,
+            "coverage": 0.7142857142857143,
+            "ba": 0.35,
+            "prevalence": 0.2857142857142857
+          }
+        }
+      },
+      "plant4-noaa.png": {
+        "means": {
+          "precision": 0.8235294117647058,
+          "other": 0.45454545454545453,
+          "diff": 0.3689839572192513,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7368421052631579,
+          "fpr": 0.3333333333333333,
+          "coverage": 0.6071428571428571,
+          "ba": 0.7017543859649124,
+          "prevalence": 0.6785714285714286
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant4-noaa.png": {
+            "cm": [
+              14,
+              3,
+              5,
+              6
+            ],
+            "precision": 0.8235294117647058,
+            "other": 0.45454545454545453,
+            "diff": 0.3689839572192513,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7368421052631579,
+            "fpr": 0.3333333333333333,
+            "coverage": 0.6071428571428571,
+            "ba": 0.7017543859649124,
+            "prevalence": 0.6785714285714286
+          }
+        }
+      },
+      "static1-Tangkt.png": {
+        "means": {
+          "precision": 0.16666666666666666,
+          "other": 0.0,
+          "diff": 0.16666666666666666,
+          "accuracy": 0.8214285714285714,
+          "sensitivity": 1.0,
+          "fpr": 0.18518518518518517,
+          "coverage": 0.21428571428571427,
+          "ba": 0.9074074074074074,
+          "prevalence": 0.03571428571428571
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static1-Tangkt.png": {
+            "cm": [
+              1,
+              5,
+              0,
+              22
+            ],
+            "precision": 0.16666666666666666,
+            "other": 0.0,
+            "diff": 0.16666666666666666,
+            "accuracy": 0.8214285714285714,
+            "sensitivity": 1.0,
+            "fpr": 0.18518518518518517,
+            "coverage": 0.21428571428571427,
+            "ba": 0.9074074074074074,
+            "prevalence": 0.03571428571428571
+          }
+        }
+      },
+      "static2-Tangkt.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.2,
+          "diff": 0.3,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.16666666666666666,
+          "fpr": 0.047619047619047616,
+          "coverage": 0.07407407407407407,
+          "ba": 0.5595238095238095,
+          "prevalence": 0.2222222222222222
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static2-Tangkt.png": {
+            "cm": [
+              1,
+              1,
+              5,
+              20
+            ],
+            "precision": 0.5,
+            "other": 0.2,
+            "diff": 0.3,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.16666666666666666,
+            "fpr": 0.047619047619047616,
+            "coverage": 0.07407407407407407,
+            "ba": 0.5595238095238095,
+            "prevalence": 0.2222222222222222
+          }
+        }
+      },
+      "static3-Tangkt.png": {
+        "means": {
+          "precision": 0.2857142857142857,
+          "other": 0.21428571428571427,
+          "diff": 0.07142857142857142,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.5714285714285714,
+          "fpr": 0.47619047619047616,
+          "coverage": 0.5,
+          "ba": 0.5476190476190477,
+          "prevalence": 0.25
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static3-Tangkt.png": {
+            "cm": [
+              4,
+              10,
+              3,
+              11
+            ],
+            "precision": 0.2857142857142857,
+            "other": 0.21428571428571427,
+            "diff": 0.07142857142857142,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.5714285714285714,
+            "fpr": 0.47619047619047616,
+            "coverage": 0.5,
+            "ba": 0.5476190476190477,
+            "prevalence": 0.25
+          }
+        }
+      },
+      "transportation1-tribune.png": {
+        "means": {
+          "precision": 0.9230769230769231,
+          "other": 0.5333333333333333,
+          "diff": 0.3897435897435898,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6,
+          "fpr": 0.125,
+          "coverage": 0.4642857142857143,
+          "ba": 0.7375,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation1-tribune.png": {
+            "cm": [
+              12,
+              1,
+              8,
+              7
+            ],
+            "precision": 0.9230769230769231,
+            "other": 0.5333333333333333,
+            "diff": 0.3897435897435898,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6,
+            "fpr": 0.125,
+            "coverage": 0.4642857142857143,
+            "ba": 0.7375,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "transportation2-wikimedia.png": {
+        "means": {
+          "precision": 0.16666666666666666,
+          "other": 0.8125,
+          "diff": -0.6458333333333334,
+          "accuracy": 0.17857142857142858,
+          "sensitivity": 0.13333333333333333,
+          "fpr": 0.7692307692307693,
+          "coverage": 0.42857142857142855,
+          "ba": 0.18205128205128202,
+          "prevalence": 0.5357142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation2-wikimedia.png": {
+            "cm": [
+              2,
+              10,
+              13,
+              3
+            ],
+            "precision": 0.16666666666666666,
+            "other": 0.8125,
+            "diff": -0.6458333333333334,
+            "accuracy": 0.17857142857142858,
+            "sensitivity": 0.13333333333333333,
+            "fpr": 0.7692307692307693,
+            "coverage": 0.42857142857142855,
+            "ba": 0.18205128205128202,
+            "prevalence": 0.5357142857142857
+          }
+        }
+      }
+    },
+    "precision_n": 25,
+    "precision_ci": [
+      0.41358311090869915,
+      0.6492491711229946
+    ],
+    "other_n": 24,
+    "other_ci": [
+      0.444804812217617,
+      0.6478728978217415
+    ],
+    "diff_n": 24,
+    "diff_ci": [
+      -0.18711550815706196,
+      0.13860701026681563
+    ],
+    "accuracy_n": 25,
+    "accuracy_ci": [
+      0.4604232804232804,
+      0.6329642857142855
+    ],
+    "sensitivity_n": 25,
+    "sensitivity_ci": [
+      0.4605052136206399,
+      0.6843123081346122
+    ],
+    "fpr_n": 25,
+    "fpr_ci": [
+      0.4011040761626288,
+      0.6334848832940937
+    ],
+    "coverage_n": 25,
+    "coverage_ci": [
+      0.47439153439153436,
+      0.6612169312169311
+    ],
+    "ba_n": 25,
+    "ba_ci": [
+      0.4499262334852907,
+      0.6117004411939022
+    ],
+    "prevalence_n": 25,
+    "prevalence_ci": [
+      0.45444444444444443,
+      0.6325410052910052
+    ]
+  },
+  "selected": {
+    "cm": [
+      191,
+      130,
+      187,
+      186
+    ],
+    "pooled": {
+      "precision": 0.5950155763239875,
+      "other": 0.5013404825737265,
+      "diff": 0.09367509375026095,
+      "accuracy": 0.5432276657060519,
+      "sensitivity": 0.5052910052910053,
+      "fpr": 0.41139240506329117,
+      "coverage": 0.46253602305475505,
+      "ba": 0.5469493001138571,
+      "prevalence": 0.5446685878962536
+    },
+    "macro": {
+      "precision": 0.5260473701350249,
+      "other": 0.5446879855012847,
+      "diff": -0.032076688836220744,
+      "accuracy": 0.5438095238095237,
+      "sensitivity": 0.43236276275436325,
+      "fpr": 0.3985182607783227,
+      "coverage": 0.46238095238095234,
+      "ba": 0.5169222509880202,
+      "prevalence": 0.5451322751322751
+    },
+    "cities": {
+      "animal1-finchester.png": {
+        "means": {
+          "precision": 0.64,
+          "other": 1.0,
+          "diff": -0.36,
+          "accuracy": 0.5714285714285714,
+          "sensitivity": 0.8421052631578947,
+          "fpr": 1.0,
+          "coverage": 0.8928571428571429,
+          "ba": 0.42105263157894735,
+          "prevalence": 0.6785714285714286
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal1-finchester.png": {
+            "cm": [
+              16,
+              9,
+              3,
+              0
+            ],
+            "precision": 0.64,
+            "other": 1.0,
+            "diff": -0.36,
+            "accuracy": 0.5714285714285714,
+            "sensitivity": 0.8421052631578947,
+            "fpr": 1.0,
+            "coverage": 0.8928571428571429,
+            "ba": 0.42105263157894735,
+            "prevalence": 0.6785714285714286
+          }
+        }
+      },
+      "animal2-finchester.png": {
+        "means": {
+          "precision": 1.0,
+          "other": 0.7272727272727273,
+          "diff": 0.2727272727272727,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.68,
+          "fpr": 0.0,
+          "coverage": 0.6071428571428571,
+          "ba": 0.8400000000000001,
+          "prevalence": 0.8928571428571429
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal2-finchester.png": {
+            "cm": [
+              17,
+              0,
+              8,
+              3
+            ],
+            "precision": 1.0,
+            "other": 0.7272727272727273,
+            "diff": 0.2727272727272727,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.68,
+            "fpr": 0.0,
+            "coverage": 0.6071428571428571,
+            "ba": 0.8400000000000001,
+            "prevalence": 0.8928571428571429
+          }
+        }
+      },
+      "architecture1-Hekm.png": {
+        "means": {
+          "precision": 0.6,
+          "other": 0.875,
+          "diff": -0.275,
+          "accuracy": 0.4642857142857143,
+          "sensitivity": 0.631578947368421,
+          "fpr": 0.8888888888888888,
+          "coverage": 0.7142857142857143,
+          "ba": 0.3713450292397661,
+          "prevalence": 0.6785714285714286
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture1-Hekm.png": {
+            "cm": [
+              12,
+              8,
+              7,
+              1
+            ],
+            "precision": 0.6,
+            "other": 0.875,
+            "diff": -0.275,
+            "accuracy": 0.4642857142857143,
+            "sensitivity": 0.631578947368421,
+            "fpr": 0.8888888888888888,
+            "coverage": 0.7142857142857143,
+            "ba": 0.3713450292397661,
+            "prevalence": 0.6785714285714286
+          }
+        }
+      },
+      "architecture2-dailymail.png": {
+        "means": {
+          "precision": 0.5454545454545454,
+          "other": 0.5,
+          "diff": 0.045454545454545414,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.8,
+          "fpr": 0.7692307692307693,
+          "coverage": 0.7857142857142857,
+          "ba": 0.5153846153846153,
+          "prevalence": 0.5357142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture2-dailymail.png": {
+            "cm": [
+              12,
+              10,
+              3,
+              3
+            ],
+            "precision": 0.5454545454545454,
+            "other": 0.5,
+            "diff": 0.045454545454545414,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.8,
+            "fpr": 0.7692307692307693,
+            "coverage": 0.7857142857142857,
+            "ba": 0.5153846153846153,
+            "prevalence": 0.5357142857142857
+          }
+        }
+      },
+      "architecture3-Tarel.png": {
+        "means": {
+          "precision": 0.4,
+          "other": 0.7647058823529411,
+          "diff": -0.3647058823529411,
+          "accuracy": 0.2962962962962963,
+          "sensitivity": 0.23529411764705882,
+          "fpr": 0.6,
+          "coverage": 0.37037037037037035,
+          "ba": 0.31764705882352945,
+          "prevalence": 0.6296296296296297
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture3-Tarel.png": {
+            "cm": [
+              4,
+              6,
+              13,
+              4
+            ],
+            "precision": 0.4,
+            "other": 0.7647058823529411,
+            "diff": -0.3647058823529411,
+            "accuracy": 0.2962962962962963,
+            "sensitivity": 0.23529411764705882,
+            "fpr": 0.6,
+            "coverage": 0.37037037037037035,
+            "ba": 0.31764705882352945,
+            "prevalence": 0.6296296296296297
+          }
+        }
+      },
+      "architecture4-Tangkt.png": {
+        "means": {
+          "precision": 0.3,
+          "other": 0.3888888888888889,
+          "diff": -0.0888888888888889,
+          "accuracy": 0.5,
+          "sensitivity": 0.3,
+          "fpr": 0.3888888888888889,
+          "coverage": 0.35714285714285715,
+          "ba": 0.4555555555555556,
+          "prevalence": 0.35714285714285715
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture4-Tangkt.png": {
+            "cm": [
+              3,
+              7,
+              7,
+              11
+            ],
+            "precision": 0.3,
+            "other": 0.3888888888888889,
+            "diff": -0.0888888888888889,
+            "accuracy": 0.5,
+            "sensitivity": 0.3,
+            "fpr": 0.3888888888888889,
+            "coverage": 0.35714285714285715,
+            "ba": 0.4555555555555556,
+            "prevalence": 0.35714285714285715
+          }
+        }
+      },
+      "human1-Tangkt.png": {
+        "means": {
+          "precision": 0.8947368421052632,
+          "other": 0.3333333333333333,
+          "diff": 0.5614035087719298,
+          "accuracy": 0.8214285714285714,
+          "sensitivity": 0.85,
+          "fpr": 0.25,
+          "coverage": 0.6785714285714286,
+          "ba": 0.8,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human1-Tangkt.png": {
+            "cm": [
+              17,
+              2,
+              3,
+              6
+            ],
+            "precision": 0.8947368421052632,
+            "other": 0.3333333333333333,
+            "diff": 0.5614035087719298,
+            "accuracy": 0.8214285714285714,
+            "sensitivity": 0.85,
+            "fpr": 0.25,
+            "coverage": 0.6785714285714286,
+            "ba": 0.8,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "human2-dzwww.png": {
+        "means": {
+          "precision": 0.0,
+          "other": 0.7692307692307693,
+          "diff": -0.7692307692307693,
+          "accuracy": 0.21428571428571427,
+          "sensitivity": 0.0,
+          "fpr": 0.25,
+          "coverage": 0.07142857142857142,
+          "ba": 0.375,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human2-dzwww.png": {
+            "cm": [
+              0,
+              2,
+              20,
+              6
+            ],
+            "precision": 0.0,
+            "other": 0.7692307692307693,
+            "diff": -0.7692307692307693,
+            "accuracy": 0.21428571428571427,
+            "sensitivity": 0.0,
+            "fpr": 0.25,
+            "coverage": 0.07142857142857142,
+            "ba": 0.375,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "human3-Tangkt.png": {
+        "means": {
+          "precision": 0.1,
+          "other": 0.3888888888888889,
+          "diff": -0.28888888888888886,
+          "accuracy": 0.42857142857142855,
+          "sensitivity": 0.125,
+          "fpr": 0.45,
+          "coverage": 0.35714285714285715,
+          "ba": 0.3375,
+          "prevalence": 0.2857142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human3-Tangkt.png": {
+            "cm": [
+              1,
+              9,
+              7,
+              11
+            ],
+            "precision": 0.1,
+            "other": 0.3888888888888889,
+            "diff": -0.28888888888888886,
+            "accuracy": 0.42857142857142855,
+            "sensitivity": 0.125,
+            "fpr": 0.45,
+            "coverage": 0.35714285714285715,
+            "ba": 0.3375,
+            "prevalence": 0.2857142857142857
+          }
+        }
+      },
+      "human4-onedayillflyaway.png": {
+        "means": {
+          "precision": 1.0,
+          "other": 0.6923076923076923,
+          "diff": 0.3076923076923077,
+          "accuracy": 0.6666666666666666,
+          "sensitivity": 0.6086956521739131,
+          "fpr": 0.0,
+          "coverage": 0.5185185185185185,
+          "ba": 0.8043478260869565,
+          "prevalence": 0.8518518518518519
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human4-onedayillflyaway.png": {
+            "cm": [
+              14,
+              0,
+              9,
+              4
+            ],
+            "precision": 1.0,
+            "other": 0.6923076923076923,
+            "diff": 0.3076923076923077,
+            "accuracy": 0.6666666666666666,
+            "sensitivity": 0.6086956521739131,
+            "fpr": 0.0,
+            "coverage": 0.5185185185185185,
+            "ba": 0.8043478260869565,
+            "prevalence": 0.8518518518518519
+          }
+        }
+      },
+      "landscape1-Hekm.png": {
+        "means": {
+          "precision": 0.5384615384615384,
+          "other": 0.3333333333333333,
+          "diff": 0.20512820512820512,
+          "accuracy": 0.6071428571428571,
+          "sensitivity": 0.5833333333333334,
+          "fpr": 0.375,
+          "coverage": 0.4642857142857143,
+          "ba": 0.6041666666666667,
+          "prevalence": 0.42857142857142855
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape1-Hekm.png": {
+            "cm": [
+              7,
+              6,
+              5,
+              10
+            ],
+            "precision": 0.5384615384615384,
+            "other": 0.3333333333333333,
+            "diff": 0.20512820512820512,
+            "accuracy": 0.6071428571428571,
+            "sensitivity": 0.5833333333333334,
+            "fpr": 0.375,
+            "coverage": 0.4642857142857143,
+            "ba": 0.6041666666666667,
+            "prevalence": 0.42857142857142855
+          }
+        }
+      },
+      "landscape2-Tangkt.png": {
+        "means": {
+          "precision": 0.8636363636363636,
+          "other": 0.8,
+          "diff": 0.0636363636363636,
+          "accuracy": 0.7407407407407407,
+          "sensitivity": 0.8260869565217391,
+          "fpr": 0.75,
+          "coverage": 0.8148148148148148,
+          "ba": 0.5380434782608696,
+          "prevalence": 0.8518518518518519
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape2-Tangkt.png": {
+            "cm": [
+              19,
+              3,
+              4,
+              1
+            ],
+            "precision": 0.8636363636363636,
+            "other": 0.8,
+            "diff": 0.0636363636363636,
+            "accuracy": 0.7407407407407407,
+            "sensitivity": 0.8260869565217391,
+            "fpr": 0.75,
+            "coverage": 0.8148148148148148,
+            "ba": 0.5380434782608696,
+            "prevalence": 0.8518518518518519
+          }
+        }
+      },
+      "landscape3-wordpress.png": {
+        "means": {
+          "precision": 0.75,
+          "other": 0.7083333333333334,
+          "diff": 0.04166666666666663,
+          "accuracy": 0.35714285714285715,
+          "sensitivity": 0.15,
+          "fpr": 0.125,
+          "coverage": 0.14285714285714285,
+          "ba": 0.5125,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape3-wordpress.png": {
+            "cm": [
+              3,
+              1,
+              17,
+              7
+            ],
+            "precision": 0.75,
+            "other": 0.7083333333333334,
+            "diff": 0.04166666666666663,
+            "accuracy": 0.35714285714285715,
+            "sensitivity": 0.15,
+            "fpr": 0.125,
+            "coverage": 0.14285714285714285,
+            "ba": 0.5125,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "night1-httpatmywindow.png": {
+        "means": {
+          "precision": 0.8,
+          "other": 0.23529411764705882,
+          "diff": 0.5647058823529412,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.6666666666666666,
+          "fpr": 0.13333333333333333,
+          "coverage": 0.37037037037037035,
+          "ba": 0.7666666666666666,
+          "prevalence": 0.4444444444444444
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night1-httpatmywindow.png": {
+            "cm": [
+              8,
+              2,
+              4,
+              13
+            ],
+            "precision": 0.8,
+            "other": 0.23529411764705882,
+            "diff": 0.5647058823529412,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.6666666666666666,
+            "fpr": 0.13333333333333333,
+            "coverage": 0.37037037037037035,
+            "ba": 0.7666666666666666,
+            "prevalence": 0.4444444444444444
+          }
+        }
+      },
+      "night2-conneva.png": {
+        "means": {
+          "precision": 1.0,
+          "other": 0.5833333333333334,
+          "diff": 0.41666666666666663,
+          "accuracy": 0.75,
+          "sensitivity": 0.6956521739130435,
+          "fpr": 0.0,
+          "coverage": 0.5714285714285714,
+          "ba": 0.8478260869565217,
+          "prevalence": 0.8214285714285714
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night2-conneva.png": {
+            "cm": [
+              16,
+              0,
+              7,
+              5
+            ],
+            "precision": 1.0,
+            "other": 0.5833333333333334,
+            "diff": 0.41666666666666663,
+            "accuracy": 0.75,
+            "sensitivity": 0.6956521739130435,
+            "fpr": 0.0,
+            "coverage": 0.5714285714285714,
+            "ba": 0.8478260869565217,
+            "prevalence": 0.8214285714285714
+          }
+        }
+      },
+      "night3-Hekm.png": {
+        "means": {
+          "precision": 0.0,
+          "other": 0.6923076923076923,
+          "diff": -0.6923076923076923,
+          "accuracy": 0.14285714285714285,
+          "sensitivity": 0.0,
+          "fpr": 0.7894736842105263,
+          "coverage": 0.5357142857142857,
+          "ba": 0.10526315789473684,
+          "prevalence": 0.32142857142857145
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night3-Hekm.png": {
+            "cm": [
+              0,
+              15,
+              9,
+              4
+            ],
+            "precision": 0.0,
+            "other": 0.6923076923076923,
+            "diff": -0.6923076923076923,
+            "accuracy": 0.14285714285714285,
+            "sensitivity": 0.0,
+            "fpr": 0.7894736842105263,
+            "coverage": 0.5357142857142857,
+            "ba": 0.10526315789473684,
+            "prevalence": 0.32142857142857145
+          }
+        }
+      },
+      "plant1-Hekm.png": {
+        "means": {
+          "precision": 0.25,
+          "other": 0.4166666666666667,
+          "diff": -0.16666666666666669,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.09090909090909091,
+          "fpr": 0.17647058823529413,
+          "coverage": 0.14285714285714285,
+          "ba": 0.45721925133689834,
+          "prevalence": 0.39285714285714285
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant1-Hekm.png": {
+            "cm": [
+              1,
+              3,
+              10,
+              14
+            ],
+            "precision": 0.25,
+            "other": 0.4166666666666667,
+            "diff": -0.16666666666666669,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.09090909090909091,
+            "fpr": 0.17647058823529413,
+            "coverage": 0.14285714285714285,
+            "ba": 0.45721925133689834,
+            "prevalence": 0.39285714285714285
+          }
+        }
+      },
+      "plant2-Kratz.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.7272727272727273,
+          "diff": -0.2272727272727273,
+          "accuracy": 0.4074074074074074,
+          "sensitivity": 0.5,
+          "fpr": 0.7272727272727273,
+          "coverage": 0.5925925925925926,
+          "ba": 0.38636363636363635,
+          "prevalence": 0.5925925925925926
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant2-Kratz.png": {
+            "cm": [
+              8,
+              8,
+              8,
+              3
+            ],
+            "precision": 0.5,
+            "other": 0.7272727272727273,
+            "diff": -0.2272727272727273,
+            "accuracy": 0.4074074074074074,
+            "sensitivity": 0.5,
+            "fpr": 0.7272727272727273,
+            "coverage": 0.5925925925925926,
+            "ba": 0.38636363636363635,
+            "prevalence": 0.5925925925925926
+          }
+        }
+      },
+      "plant3-Kratz.png": {
+        "means": {
+          "precision": 0.1875,
+          "other": 0.4166666666666667,
+          "diff": -0.22916666666666669,
+          "accuracy": 0.35714285714285715,
+          "sensitivity": 0.375,
+          "fpr": 0.65,
+          "coverage": 0.5714285714285714,
+          "ba": 0.3625,
+          "prevalence": 0.2857142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant3-Kratz.png": {
+            "cm": [
+              3,
+              13,
+              5,
+              7
+            ],
+            "precision": 0.1875,
+            "other": 0.4166666666666667,
+            "diff": -0.22916666666666669,
+            "accuracy": 0.35714285714285715,
+            "sensitivity": 0.375,
+            "fpr": 0.65,
+            "coverage": 0.5714285714285714,
+            "ba": 0.3625,
+            "prevalence": 0.2857142857142857
+          }
+        }
+      },
+      "plant4-noaa.png": {
+        "means": {
+          "precision": 0.8235294117647058,
+          "other": 0.45454545454545453,
+          "diff": 0.3689839572192513,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7368421052631579,
+          "fpr": 0.3333333333333333,
+          "coverage": 0.6071428571428571,
+          "ba": 0.7017543859649124,
+          "prevalence": 0.6785714285714286
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant4-noaa.png": {
+            "cm": [
+              14,
+              3,
+              5,
+              6
+            ],
+            "precision": 0.8235294117647058,
+            "other": 0.45454545454545453,
+            "diff": 0.3689839572192513,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7368421052631579,
+            "fpr": 0.3333333333333333,
+            "coverage": 0.6071428571428571,
+            "ba": 0.7017543859649124,
+            "prevalence": 0.6785714285714286
+          }
+        }
+      },
+      "static1-Tangkt.png": {
+        "means": {
+          "precision": 0.0,
+          "other": 0.043478260869565216,
+          "diff": -0.043478260869565216,
+          "accuracy": 0.7857142857142857,
+          "sensitivity": 0.0,
+          "fpr": 0.18518518518518517,
+          "coverage": 0.17857142857142858,
+          "ba": 0.40740740740740744,
+          "prevalence": 0.03571428571428571
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static1-Tangkt.png": {
+            "cm": [
+              0,
+              5,
+              1,
+              22
+            ],
+            "precision": 0.0,
+            "other": 0.043478260869565216,
+            "diff": -0.043478260869565216,
+            "accuracy": 0.7857142857142857,
+            "sensitivity": 0.0,
+            "fpr": 0.18518518518518517,
+            "coverage": 0.17857142857142858,
+            "ba": 0.40740740740740744,
+            "prevalence": 0.03571428571428571
+          }
+        }
+      },
+      "static2-Tangkt.png": {
+        "means": {
+          "precision": null,
+          "other": 0.2222222222222222,
+          "diff": null,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.0,
+          "fpr": 0.0,
+          "coverage": 0.0,
+          "ba": 0.5,
+          "prevalence": 0.2222222222222222
+        },
+        "n": {
+          "precision": 0,
+          "other": 1,
+          "diff": 0,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static2-Tangkt.png": {
+            "cm": [
+              0,
+              0,
+              6,
+              21
+            ],
+            "precision": null,
+            "other": 0.2222222222222222,
+            "diff": null,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.0,
+            "fpr": 0.0,
+            "coverage": 0.0,
+            "ba": 0.5,
+            "prevalence": 0.2222222222222222
+          }
+        }
+      },
+      "static3-Tangkt.png": {
+        "means": {
+          "precision": 0.25,
+          "other": 0.25,
+          "diff": 0.0,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.42857142857142855,
+          "fpr": 0.42857142857142855,
+          "coverage": 0.42857142857142855,
+          "ba": 0.5,
+          "prevalence": 0.25
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static3-Tangkt.png": {
+            "cm": [
+              3,
+              9,
+              4,
+              12
+            ],
+            "precision": 0.25,
+            "other": 0.25,
+            "diff": 0.0,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.42857142857142855,
+            "fpr": 0.42857142857142855,
+            "coverage": 0.42857142857142855,
+            "ba": 0.5,
+            "prevalence": 0.25
+          }
+        }
+      },
+      "transportation1-tribune.png": {
+        "means": {
+          "precision": 1.0,
+          "other": 0.5294117647058824,
+          "diff": 0.47058823529411764,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.55,
+          "fpr": 0.0,
+          "coverage": 0.39285714285714285,
+          "ba": 0.775,
+          "prevalence": 0.7142857142857143
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation1-tribune.png": {
+            "cm": [
+              11,
+              0,
+              9,
+              8
+            ],
+            "precision": 1.0,
+            "other": 0.5294117647058824,
+            "diff": 0.47058823529411764,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.55,
+            "fpr": 0.0,
+            "coverage": 0.39285714285714285,
+            "ba": 0.775,
+            "prevalence": 0.7142857142857143
+          }
+        }
+      },
+      "transportation2-wikimedia.png": {
+        "means": {
+          "precision": 0.18181818181818182,
+          "other": 0.7647058823529411,
+          "diff": -0.5828877005347592,
+          "accuracy": 0.21428571428571427,
+          "sensitivity": 0.13333333333333333,
+          "fpr": 0.6923076923076923,
+          "coverage": 0.39285714285714285,
+          "ba": 0.2205128205128205,
+          "prevalence": 0.5357142857142857
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation2-wikimedia.png": {
+            "cm": [
+              2,
+              9,
+              13,
+              4
+            ],
+            "precision": 0.18181818181818182,
+            "other": 0.7647058823529411,
+            "diff": -0.5828877005347592,
+            "accuracy": 0.21428571428571427,
+            "sensitivity": 0.13333333333333333,
+            "fpr": 0.6923076923076923,
+            "coverage": 0.39285714285714285,
+            "ba": 0.2205128205128205,
+            "prevalence": 0.5357142857142857
+          }
+        }
+      }
+    },
+    "precision_n": 24,
+    "precision_ci": [
+      0.39028186607155746,
+      0.6645679912515243
+    ],
+    "other_n": 25,
+    "other_ci": [
+      0.45245725671032583,
+      0.634894733484759
+    ],
+    "diff_n": 24,
+    "diff_ci": [
+      -0.18114442170849077,
+      0.11249319130467847
+    ],
+    "accuracy_n": 25,
+    "accuracy_ci": [
+      0.4661904761904762,
+      0.6196825396825397
+    ],
+    "sensitivity_n": 25,
+    "sensitivity_ci": [
+      0.3143243543845664,
+      0.5475627291694708
+    ],
+    "fpr_n": 25,
+    "fpr_ci": [
+      0.2805044790721261,
+      0.5201488470851473
+    ],
+    "coverage_n": 25,
+    "coverage_ci": [
+      0.3710039682539682,
+      0.5505833333333331
+    ],
+    "ba_n": 25,
+    "ba_ci": [
+      0.4397719756564335,
+      0.5957270623282604
+    ],
+    "prevalence_n": 25,
+    "prevalence_ci": [
+      0.45444444444444443,
+      0.6325410052910052
+    ]
+  },
+  "both": {
+    "cm": [
+      229,
+      166,
+      465,
+      528
+    ],
+    "pooled": {
+      "precision": 0.579746835443038,
+      "other": 0.46827794561933533,
+      "diff": 0.11146888982370262,
+      "accuracy": 0.5453890489913544,
+      "sensitivity": 0.329971181556196,
+      "fpr": 0.23919308357348704,
+      "coverage": 0.2845821325648415,
+      "ba": 0.5453890489913544,
+      "prevalence": 0.5
+    },
+    "macro": {
+      "precision": 0.5314777732071849,
+      "other": 0.45965373202920873,
+      "diff": 0.07182404117797622,
+      "accuracy": 0.5460582010582011,
+      "sensitivity": 0.33042328042328045,
+      "fpr": 0.2383068783068783,
+      "coverage": 0.2843650793650794,
+      "ba": 0.5460582010582011,
+      "prevalence": 0.5
+    },
+    "cities": {
+      "animal1-finchester.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": 0.32142857142857145,
+          "diff": 0.35714285714285715,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.32142857142857145,
+          "coverage": 0.5,
+          "ba": 0.6785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal1-finchester.png": {
+            "cm": [
+              19,
+              9,
+              9,
+              19
+            ],
+            "precision": 0.6785714285714286,
+            "other": 0.32142857142857145,
+            "diff": 0.35714285714285715,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.32142857142857145,
+            "coverage": 0.5,
+            "ba": 0.6785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "animal2-finchester.png": {
+        "means": {
+          "precision": 1.0,
+          "other": 0.2,
+          "diff": 0.8,
+          "accuracy": 0.875,
+          "sensitivity": 0.75,
+          "fpr": 0.0,
+          "coverage": 0.375,
+          "ba": 0.875,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal2-finchester.png": {
+            "cm": [
+              21,
+              0,
+              7,
+              28
+            ],
+            "precision": 1.0,
+            "other": 0.2,
+            "diff": 0.8,
+            "accuracy": 0.875,
+            "sensitivity": 0.75,
+            "fpr": 0.0,
+            "coverage": 0.375,
+            "ba": 0.875,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture1-Hekm.png": {
+        "means": {
+          "precision": 0.6190476190476191,
+          "other": 0.42857142857142855,
+          "diff": 0.19047619047619052,
+          "accuracy": 0.5892857142857143,
+          "sensitivity": 0.4642857142857143,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.375,
+          "ba": 0.5892857142857144,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture1-Hekm.png": {
+            "cm": [
+              13,
+              8,
+              15,
+              20
+            ],
+            "precision": 0.6190476190476191,
+            "other": 0.42857142857142855,
+            "diff": 0.19047619047619052,
+            "accuracy": 0.5892857142857143,
+            "sensitivity": 0.4642857142857143,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.375,
+            "ba": 0.5892857142857144,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture2-dailymail.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.5,
+          "diff": 0.0,
+          "accuracy": 0.5,
+          "sensitivity": 0.42857142857142855,
+          "fpr": 0.42857142857142855,
+          "coverage": 0.42857142857142855,
+          "ba": 0.5,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture2-dailymail.png": {
+            "cm": [
+              12,
+              12,
+              16,
+              16
+            ],
+            "precision": 0.5,
+            "other": 0.5,
+            "diff": 0.0,
+            "accuracy": 0.5,
+            "sensitivity": 0.42857142857142855,
+            "fpr": 0.42857142857142855,
+            "coverage": 0.42857142857142855,
+            "ba": 0.5,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture3-Tarel.png": {
+        "means": {
+          "precision": 0.5384615384615384,
+          "other": 0.4878048780487805,
+          "diff": 0.05065666041275796,
+          "accuracy": 0.5185185185185185,
+          "sensitivity": 0.25925925925925924,
+          "fpr": 0.2222222222222222,
+          "coverage": 0.24074074074074073,
+          "ba": 0.5185185185185186,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture3-Tarel.png": {
+            "cm": [
+              7,
+              6,
+              20,
+              21
+            ],
+            "precision": 0.5384615384615384,
+            "other": 0.4878048780487805,
+            "diff": 0.05065666041275796,
+            "accuracy": 0.5185185185185185,
+            "sensitivity": 0.25925925925925924,
+            "fpr": 0.2222222222222222,
+            "coverage": 0.24074074074074073,
+            "ba": 0.5185185185185186,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture4-Tangkt.png": {
+        "means": {
+          "precision": 0.2727272727272727,
+          "other": 0.5555555555555556,
+          "diff": -0.2828282828282829,
+          "accuracy": 0.4107142857142857,
+          "sensitivity": 0.10714285714285714,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.19642857142857142,
+          "ba": 0.41071428571428575,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture4-Tangkt.png": {
+            "cm": [
+              3,
+              8,
+              25,
+              20
+            ],
+            "precision": 0.2727272727272727,
+            "other": 0.5555555555555556,
+            "diff": -0.2828282828282829,
+            "accuracy": 0.4107142857142857,
+            "sensitivity": 0.10714285714285714,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.19642857142857142,
+            "ba": 0.41071428571428575,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human1-Tangkt.png": {
+        "means": {
+          "precision": 0.8636363636363636,
+          "other": 0.2647058823529412,
+          "diff": 0.5989304812834224,
+          "accuracy": 0.7857142857142857,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.10714285714285714,
+          "coverage": 0.39285714285714285,
+          "ba": 0.7857142857142857,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human1-Tangkt.png": {
+            "cm": [
+              19,
+              3,
+              9,
+              25
+            ],
+            "precision": 0.8636363636363636,
+            "other": 0.2647058823529412,
+            "diff": 0.5989304812834224,
+            "accuracy": 0.7857142857142857,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.10714285714285714,
+            "coverage": 0.39285714285714285,
+            "ba": 0.7857142857142857,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human2-dzwww.png": {
+        "means": {
+          "precision": 0.0,
+          "other": 0.5283018867924528,
+          "diff": -0.5283018867924528,
+          "accuracy": 0.44642857142857145,
+          "sensitivity": 0.0,
+          "fpr": 0.10714285714285714,
+          "coverage": 0.05357142857142857,
+          "ba": 0.44642857142857145,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human2-dzwww.png": {
+            "cm": [
+              0,
+              3,
+              28,
+              25
+            ],
+            "precision": 0.0,
+            "other": 0.5283018867924528,
+            "diff": -0.5283018867924528,
+            "accuracy": 0.44642857142857145,
+            "sensitivity": 0.0,
+            "fpr": 0.10714285714285714,
+            "coverage": 0.05357142857142857,
+            "ba": 0.44642857142857145,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human3-Tangkt.png": {
+        "means": {
+          "precision": 0.15384615384615385,
+          "other": 0.6046511627906976,
+          "diff": -0.4508050089445438,
+          "accuracy": 0.3392857142857143,
+          "sensitivity": 0.07142857142857142,
+          "fpr": 0.39285714285714285,
+          "coverage": 0.23214285714285715,
+          "ba": 0.3392857142857143,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human3-Tangkt.png": {
+            "cm": [
+              2,
+              11,
+              26,
+              17
+            ],
+            "precision": 0.15384615384615385,
+            "other": 0.6046511627906976,
+            "diff": -0.4508050089445438,
+            "accuracy": 0.3392857142857143,
+            "sensitivity": 0.07142857142857142,
+            "fpr": 0.39285714285714285,
+            "coverage": 0.23214285714285715,
+            "ba": 0.3392857142857143,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human4-onedayillflyaway.png": {
+        "means": {
+          "precision": 0.9411764705882353,
+          "other": 0.2972972972972973,
+          "diff": 0.6438791732909379,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.5925925925925926,
+          "fpr": 0.037037037037037035,
+          "coverage": 0.3148148148148148,
+          "ba": 0.7777777777777778,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human4-onedayillflyaway.png": {
+            "cm": [
+              16,
+              1,
+              11,
+              26
+            ],
+            "precision": 0.9411764705882353,
+            "other": 0.2972972972972973,
+            "diff": 0.6438791732909379,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.5925925925925926,
+            "fpr": 0.037037037037037035,
+            "coverage": 0.3148148148148148,
+            "ba": 0.7777777777777778,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape1-Hekm.png": {
+        "means": {
+          "precision": 0.5333333333333333,
+          "other": 0.4878048780487805,
+          "diff": 0.04552845528455285,
+          "accuracy": 0.5178571428571429,
+          "sensitivity": 0.2857142857142857,
+          "fpr": 0.25,
+          "coverage": 0.26785714285714285,
+          "ba": 0.5178571428571428,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape1-Hekm.png": {
+            "cm": [
+              8,
+              7,
+              20,
+              21
+            ],
+            "precision": 0.5333333333333333,
+            "other": 0.4878048780487805,
+            "diff": 0.04552845528455285,
+            "accuracy": 0.5178571428571429,
+            "sensitivity": 0.2857142857142857,
+            "fpr": 0.25,
+            "coverage": 0.26785714285714285,
+            "ba": 0.5178571428571428,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape2-Tangkt.png": {
+        "means": {
+          "precision": 0.875,
+          "other": 0.2,
+          "diff": 0.675,
+          "accuracy": 0.8333333333333334,
+          "sensitivity": 0.7777777777777778,
+          "fpr": 0.1111111111111111,
+          "coverage": 0.4444444444444444,
+          "ba": 0.8333333333333333,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape2-Tangkt.png": {
+            "cm": [
+              21,
+              3,
+              6,
+              24
+            ],
+            "precision": 0.875,
+            "other": 0.2,
+            "diff": 0.675,
+            "accuracy": 0.8333333333333334,
+            "sensitivity": 0.7777777777777778,
+            "fpr": 0.1111111111111111,
+            "coverage": 0.4444444444444444,
+            "ba": 0.8333333333333333,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape3-wordpress.png": {
+        "means": {
+          "precision": 0.6666666666666666,
+          "other": 0.46808510638297873,
+          "diff": 0.1985815602836879,
+          "accuracy": 0.5535714285714286,
+          "sensitivity": 0.21428571428571427,
+          "fpr": 0.10714285714285714,
+          "coverage": 0.16071428571428573,
+          "ba": 0.5535714285714285,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape3-wordpress.png": {
+            "cm": [
+              6,
+              3,
+              22,
+              25
+            ],
+            "precision": 0.6666666666666666,
+            "other": 0.46808510638297873,
+            "diff": 0.1985815602836879,
+            "accuracy": 0.5535714285714286,
+            "sensitivity": 0.21428571428571427,
+            "fpr": 0.10714285714285714,
+            "coverage": 0.16071428571428573,
+            "ba": 0.5535714285714285,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night1-httpatmywindow.png": {
+        "means": {
+          "precision": 0.8,
+          "other": 0.4318181818181818,
+          "diff": 0.3681818181818182,
+          "accuracy": 0.6111111111111112,
+          "sensitivity": 0.2962962962962963,
+          "fpr": 0.07407407407407407,
+          "coverage": 0.18518518518518517,
+          "ba": 0.6111111111111112,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night1-httpatmywindow.png": {
+            "cm": [
+              8,
+              2,
+              19,
+              25
+            ],
+            "precision": 0.8,
+            "other": 0.4318181818181818,
+            "diff": 0.3681818181818182,
+            "accuracy": 0.6111111111111112,
+            "sensitivity": 0.2962962962962963,
+            "fpr": 0.07407407407407407,
+            "coverage": 0.18518518518518517,
+            "ba": 0.6111111111111112,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night2-conneva.png": {
+        "means": {
+          "precision": 0.9,
+          "other": 0.2777777777777778,
+          "diff": 0.6222222222222222,
+          "accuracy": 0.7857142857142857,
+          "sensitivity": 0.6428571428571429,
+          "fpr": 0.07142857142857142,
+          "coverage": 0.35714285714285715,
+          "ba": 0.7857142857142857,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night2-conneva.png": {
+            "cm": [
+              18,
+              2,
+              10,
+              26
+            ],
+            "precision": 0.9,
+            "other": 0.2777777777777778,
+            "diff": 0.6222222222222222,
+            "accuracy": 0.7857142857142857,
+            "sensitivity": 0.6428571428571429,
+            "fpr": 0.07142857142857142,
+            "coverage": 0.35714285714285715,
+            "ba": 0.7857142857142857,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night3-Hekm.png": {
+        "means": {
+          "precision": 0.058823529411764705,
+          "other": 0.6923076923076923,
+          "diff": -0.6334841628959276,
+          "accuracy": 0.23214285714285715,
+          "sensitivity": 0.03571428571428571,
+          "fpr": 0.5714285714285714,
+          "coverage": 0.30357142857142855,
+          "ba": 0.2321428571428572,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night3-Hekm.png": {
+            "cm": [
+              1,
+              16,
+              27,
+              12
+            ],
+            "precision": 0.058823529411764705,
+            "other": 0.6923076923076923,
+            "diff": -0.6334841628959276,
+            "accuracy": 0.23214285714285715,
+            "sensitivity": 0.03571428571428571,
+            "fpr": 0.5714285714285714,
+            "coverage": 0.30357142857142855,
+            "ba": 0.2321428571428572,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant1-Hekm.png": {
+        "means": {
+          "precision": 0.32,
+          "other": 0.6451612903225806,
+          "diff": -0.3251612903225806,
+          "accuracy": 0.3392857142857143,
+          "sensitivity": 0.2857142857142857,
+          "fpr": 0.6071428571428571,
+          "coverage": 0.44642857142857145,
+          "ba": 0.33928571428571425,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant1-Hekm.png": {
+            "cm": [
+              8,
+              17,
+              20,
+              11
+            ],
+            "precision": 0.32,
+            "other": 0.6451612903225806,
+            "diff": -0.3251612903225806,
+            "accuracy": 0.3392857142857143,
+            "sensitivity": 0.2857142857142857,
+            "fpr": 0.6071428571428571,
+            "coverage": 0.44642857142857145,
+            "ba": 0.33928571428571425,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant2-Kratz.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.5,
+          "diff": 0.0,
+          "accuracy": 0.5,
+          "sensitivity": 0.3333333333333333,
+          "fpr": 0.3333333333333333,
+          "coverage": 0.3333333333333333,
+          "ba": 0.5,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant2-Kratz.png": {
+            "cm": [
+              9,
+              9,
+              18,
+              18
+            ],
+            "precision": 0.5,
+            "other": 0.5,
+            "diff": 0.0,
+            "accuracy": 0.5,
+            "sensitivity": 0.3333333333333333,
+            "fpr": 0.3333333333333333,
+            "coverage": 0.3333333333333333,
+            "ba": 0.5,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant3-Kratz.png": {
+        "means": {
+          "precision": 0.2,
+          "other": 0.6666666666666666,
+          "diff": -0.4666666666666666,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.14285714285714285,
+          "fpr": 0.5714285714285714,
+          "coverage": 0.35714285714285715,
+          "ba": 0.2857142857142857,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant3-Kratz.png": {
+            "cm": [
+              4,
+              16,
+              24,
+              12
+            ],
+            "precision": 0.2,
+            "other": 0.6666666666666666,
+            "diff": -0.4666666666666666,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.14285714285714285,
+            "fpr": 0.5714285714285714,
+            "coverage": 0.35714285714285715,
+            "ba": 0.2857142857142857,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant4-noaa.png": {
+        "means": {
+          "precision": 0.8235294117647058,
+          "other": 0.358974358974359,
+          "diff": 0.46455505279034687,
+          "accuracy": 0.6964285714285714,
+          "sensitivity": 0.5,
+          "fpr": 0.10714285714285714,
+          "coverage": 0.30357142857142855,
+          "ba": 0.6964285714285714,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant4-noaa.png": {
+            "cm": [
+              14,
+              3,
+              14,
+              25
+            ],
+            "precision": 0.8235294117647058,
+            "other": 0.358974358974359,
+            "diff": 0.46455505279034687,
+            "accuracy": 0.6964285714285714,
+            "sensitivity": 0.5,
+            "fpr": 0.10714285714285714,
+            "coverage": 0.30357142857142855,
+            "ba": 0.6964285714285714,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static1-Tangkt.png": {
+        "means": {
+          "precision": 0.16666666666666666,
+          "other": 0.54,
+          "diff": -0.3733333333333334,
+          "accuracy": 0.42857142857142855,
+          "sensitivity": 0.03571428571428571,
+          "fpr": 0.17857142857142858,
+          "coverage": 0.10714285714285714,
+          "ba": 0.4285714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static1-Tangkt.png": {
+            "cm": [
+              1,
+              5,
+              27,
+              23
+            ],
+            "precision": 0.16666666666666666,
+            "other": 0.54,
+            "diff": -0.3733333333333334,
+            "accuracy": 0.42857142857142855,
+            "sensitivity": 0.03571428571428571,
+            "fpr": 0.17857142857142858,
+            "coverage": 0.10714285714285714,
+            "ba": 0.4285714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static2-Tangkt.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.5,
+          "diff": 0.0,
+          "accuracy": 0.5,
+          "sensitivity": 0.037037037037037035,
+          "fpr": 0.037037037037037035,
+          "coverage": 0.037037037037037035,
+          "ba": 0.5,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static2-Tangkt.png": {
+            "cm": [
+              1,
+              1,
+              26,
+              26
+            ],
+            "precision": 0.5,
+            "other": 0.5,
+            "diff": 0.0,
+            "accuracy": 0.5,
+            "sensitivity": 0.037037037037037035,
+            "fpr": 0.037037037037037035,
+            "coverage": 0.037037037037037035,
+            "ba": 0.5,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static3-Tangkt.png": {
+        "means": {
+          "precision": 0.2857142857142857,
+          "other": 0.5714285714285714,
+          "diff": -0.2857142857142857,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.14285714285714285,
+          "fpr": 0.35714285714285715,
+          "coverage": 0.25,
+          "ba": 0.3928571428571428,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static3-Tangkt.png": {
+            "cm": [
+              4,
+              10,
+              24,
+              18
+            ],
+            "precision": 0.2857142857142857,
+            "other": 0.5714285714285714,
+            "diff": -0.2857142857142857,
+            "accuracy": 0.39285714285714285,
+            "sensitivity": 0.14285714285714285,
+            "fpr": 0.35714285714285715,
+            "coverage": 0.25,
+            "ba": 0.3928571428571428,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "transportation1-tribune.png": {
+        "means": {
+          "precision": 0.9230769230769231,
+          "other": 0.37209302325581395,
+          "diff": 0.5509838998211092,
+          "accuracy": 0.6964285714285714,
+          "sensitivity": 0.42857142857142855,
+          "fpr": 0.03571428571428571,
+          "coverage": 0.23214285714285715,
+          "ba": 0.6964285714285714,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation1-tribune.png": {
+            "cm": [
+              12,
+              1,
+              16,
+              27
+            ],
+            "precision": 0.9230769230769231,
+            "other": 0.37209302325581395,
+            "diff": 0.5509838998211092,
+            "accuracy": 0.6964285714285714,
+            "sensitivity": 0.42857142857142855,
+            "fpr": 0.03571428571428571,
+            "coverage": 0.23214285714285715,
+            "ba": 0.6964285714285714,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "transportation2-wikimedia.png": {
+        "means": {
+          "precision": 0.16666666666666666,
+          "other": 0.5909090909090909,
+          "diff": -0.4242424242424243,
+          "accuracy": 0.35714285714285715,
+          "sensitivity": 0.07142857142857142,
+          "fpr": 0.35714285714285715,
+          "coverage": 0.21428571428571427,
+          "ba": 0.3571428571428571,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation2-wikimedia.png": {
+            "cm": [
+              2,
+              10,
+              26,
+              18
+            ],
+            "precision": 0.16666666666666666,
+            "other": 0.5909090909090909,
+            "diff": -0.4242424242424243,
+            "accuracy": 0.35714285714285715,
+            "sensitivity": 0.07142857142857142,
+            "fpr": 0.35714285714285715,
+            "coverage": 0.21428571428571427,
+            "ba": 0.3571428571428571,
+            "prevalence": 0.5
+          }
+        }
+      }
+    },
+    "precision_n": 25,
+    "precision_ci": [
+      0.41358311090869915,
+      0.6492491711229946
+    ],
+    "other_n": 25,
+    "other_ci": [
+      0.40385428531034184,
+      0.5126161258389969
+    ],
+    "diff_n": 25,
+    "diff_ci": [
+      -0.09737760158526276,
+      0.23977708214989382
+    ],
+    "accuracy_n": 25,
+    "accuracy_ci": [
+      0.4774332010582011,
+      0.6158736772486773
+    ],
+    "sensitivity_n": 25,
+    "sensitivity_ci": [
+      0.23576587301587304,
+      0.42857142857142855
+    ],
+    "fpr_n": 25,
+    "fpr_ci": [
+      0.17132142857142854,
+      0.3097910052910051
+    ],
+    "coverage_n": 25,
+    "coverage_ci": [
+      0.2369834656084656,
+      0.3305568783068782
+    ],
+    "ba_n": 25,
+    "ba_ci": [
+      0.47735449735449736,
+      0.616667328042328
+    ],
+    "prevalence_n": 25,
+    "prevalence_ci": [
+      0.5,
+      0.5
+    ]
+  },
+  "brisque": {
+    "cm": [
+      379,
+      315,
+      315,
+      379
+    ],
+    "pooled": {
+      "precision": 0.5461095100864554,
+      "other": 0.4538904899135447,
+      "diff": 0.09221902017291067,
+      "accuracy": 0.5461095100864554,
+      "sensitivity": 0.5461095100864554,
+      "fpr": 0.4538904899135447,
+      "coverage": 0.5,
+      "ba": 0.5461095100864553,
+      "prevalence": 0.5
+    },
+    "macro": {
+      "precision": 0.5469841269841269,
+      "other": 0.453015873015873,
+      "diff": 0.09396825396825398,
+      "accuracy": 0.5469841269841269,
+      "sensitivity": 0.5469841269841269,
+      "fpr": 0.453015873015873,
+      "coverage": 0.5,
+      "ba": 0.5469841269841269,
+      "prevalence": 0.5
+    },
+    "cities": {
+      "animal1-finchester.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": 0.32142857142857145,
+          "diff": 0.35714285714285715,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.32142857142857145,
+          "coverage": 0.5,
+          "ba": 0.6785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal1-finchester.png": {
+            "cm": [
+              19,
+              9,
+              9,
+              19
+            ],
+            "precision": 0.6785714285714286,
+            "other": 0.32142857142857145,
+            "diff": 0.35714285714285715,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.32142857142857145,
+            "coverage": 0.5,
+            "ba": 0.6785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "animal2-finchester.png": {
+        "means": {
+          "precision": 0.8571428571428571,
+          "other": 0.14285714285714285,
+          "diff": 0.7142857142857142,
+          "accuracy": 0.8571428571428571,
+          "sensitivity": 0.8571428571428571,
+          "fpr": 0.14285714285714285,
+          "coverage": 0.5,
+          "ba": 0.8571428571428572,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal2-finchester.png": {
+            "cm": [
+              24,
+              4,
+              4,
+              24
+            ],
+            "precision": 0.8571428571428571,
+            "other": 0.14285714285714285,
+            "diff": 0.7142857142857142,
+            "accuracy": 0.8571428571428571,
+            "sensitivity": 0.8571428571428571,
+            "fpr": 0.14285714285714285,
+            "coverage": 0.5,
+            "ba": 0.8571428571428572,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture1-Hekm.png": {
+        "means": {
+          "precision": 0.5,
+          "other": 0.5,
+          "diff": 0.0,
+          "accuracy": 0.5,
+          "sensitivity": 0.5,
+          "fpr": 0.5,
+          "coverage": 0.5,
+          "ba": 0.5,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture1-Hekm.png": {
+            "cm": [
+              14,
+              14,
+              14,
+              14
+            ],
+            "precision": 0.5,
+            "other": 0.5,
+            "diff": 0.0,
+            "accuracy": 0.5,
+            "sensitivity": 0.5,
+            "fpr": 0.5,
+            "coverage": 0.5,
+            "ba": 0.5,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture2-dailymail.png": {
+        "means": {
+          "precision": 0.4642857142857143,
+          "other": 0.5357142857142857,
+          "diff": -0.0714285714285714,
+          "accuracy": 0.4642857142857143,
+          "sensitivity": 0.4642857142857143,
+          "fpr": 0.5357142857142857,
+          "coverage": 0.5,
+          "ba": 0.46428571428571436,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture2-dailymail.png": {
+            "cm": [
+              13,
+              15,
+              15,
+              13
+            ],
+            "precision": 0.4642857142857143,
+            "other": 0.5357142857142857,
+            "diff": -0.0714285714285714,
+            "accuracy": 0.4642857142857143,
+            "sensitivity": 0.4642857142857143,
+            "fpr": 0.5357142857142857,
+            "coverage": 0.5,
+            "ba": 0.46428571428571436,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture3-Tarel.png": {
+        "means": {
+          "precision": 0.4074074074074074,
+          "other": 0.5925925925925926,
+          "diff": -0.18518518518518517,
+          "accuracy": 0.4074074074074074,
+          "sensitivity": 0.4074074074074074,
+          "fpr": 0.5925925925925926,
+          "coverage": 0.5,
+          "ba": 0.40740740740740744,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture3-Tarel.png": {
+            "cm": [
+              11,
+              16,
+              16,
+              11
+            ],
+            "precision": 0.4074074074074074,
+            "other": 0.5925925925925926,
+            "diff": -0.18518518518518517,
+            "accuracy": 0.4074074074074074,
+            "sensitivity": 0.4074074074074074,
+            "fpr": 0.5925925925925926,
+            "coverage": 0.5,
+            "ba": 0.40740740740740744,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture4-Tangkt.png": {
+        "means": {
+          "precision": 0.4642857142857143,
+          "other": 0.5357142857142857,
+          "diff": -0.0714285714285714,
+          "accuracy": 0.4642857142857143,
+          "sensitivity": 0.4642857142857143,
+          "fpr": 0.5357142857142857,
+          "coverage": 0.5,
+          "ba": 0.46428571428571436,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture4-Tangkt.png": {
+            "cm": [
+              13,
+              15,
+              15,
+              13
+            ],
+            "precision": 0.4642857142857143,
+            "other": 0.5357142857142857,
+            "diff": -0.0714285714285714,
+            "accuracy": 0.4642857142857143,
+            "sensitivity": 0.4642857142857143,
+            "fpr": 0.5357142857142857,
+            "coverage": 0.5,
+            "ba": 0.46428571428571436,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human1-Tangkt.png": {
+        "means": {
+          "precision": 0.8571428571428571,
+          "other": 0.14285714285714285,
+          "diff": 0.7142857142857142,
+          "accuracy": 0.8571428571428571,
+          "sensitivity": 0.8571428571428571,
+          "fpr": 0.14285714285714285,
+          "coverage": 0.5,
+          "ba": 0.8571428571428572,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human1-Tangkt.png": {
+            "cm": [
+              24,
+              4,
+              4,
+              24
+            ],
+            "precision": 0.8571428571428571,
+            "other": 0.14285714285714285,
+            "diff": 0.7142857142857142,
+            "accuracy": 0.8571428571428571,
+            "sensitivity": 0.8571428571428571,
+            "fpr": 0.14285714285714285,
+            "coverage": 0.5,
+            "ba": 0.8571428571428572,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human2-dzwww.png": {
+        "means": {
+          "precision": 0.17857142857142858,
+          "other": 0.8214285714285714,
+          "diff": -0.6428571428571428,
+          "accuracy": 0.17857142857142858,
+          "sensitivity": 0.17857142857142858,
+          "fpr": 0.8214285714285714,
+          "coverage": 0.5,
+          "ba": 0.1785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human2-dzwww.png": {
+            "cm": [
+              5,
+              23,
+              23,
+              5
+            ],
+            "precision": 0.17857142857142858,
+            "other": 0.8214285714285714,
+            "diff": -0.6428571428571428,
+            "accuracy": 0.17857142857142858,
+            "sensitivity": 0.17857142857142858,
+            "fpr": 0.8214285714285714,
+            "coverage": 0.5,
+            "ba": 0.1785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human3-Tangkt.png": {
+        "means": {
+          "precision": 0.39285714285714285,
+          "other": 0.6071428571428571,
+          "diff": -0.21428571428571425,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.39285714285714285,
+          "fpr": 0.6071428571428571,
+          "coverage": 0.5,
+          "ba": 0.39285714285714285,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human3-Tangkt.png": {
+            "cm": [
+              11,
+              17,
+              17,
+              11
+            ],
+            "precision": 0.39285714285714285,
+            "other": 0.6071428571428571,
+            "diff": -0.21428571428571425,
+            "accuracy": 0.39285714285714285,
+            "sensitivity": 0.39285714285714285,
+            "fpr": 0.6071428571428571,
+            "coverage": 0.5,
+            "ba": 0.39285714285714285,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human4-onedayillflyaway.png": {
+        "means": {
+          "precision": 0.7037037037037037,
+          "other": 0.2962962962962963,
+          "diff": 0.40740740740740744,
+          "accuracy": 0.7037037037037037,
+          "sensitivity": 0.7037037037037037,
+          "fpr": 0.2962962962962963,
+          "coverage": 0.5,
+          "ba": 0.7037037037037037,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human4-onedayillflyaway.png": {
+            "cm": [
+              19,
+              8,
+              8,
+              19
+            ],
+            "precision": 0.7037037037037037,
+            "other": 0.2962962962962963,
+            "diff": 0.40740740740740744,
+            "accuracy": 0.7037037037037037,
+            "sensitivity": 0.7037037037037037,
+            "fpr": 0.2962962962962963,
+            "coverage": 0.5,
+            "ba": 0.7037037037037037,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape1-Hekm.png": {
+        "means": {
+          "precision": 0.6071428571428571,
+          "other": 0.39285714285714285,
+          "diff": 0.21428571428571425,
+          "accuracy": 0.6071428571428571,
+          "sensitivity": 0.6071428571428571,
+          "fpr": 0.39285714285714285,
+          "coverage": 0.5,
+          "ba": 0.6071428571428572,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape1-Hekm.png": {
+            "cm": [
+              17,
+              11,
+              11,
+              17
+            ],
+            "precision": 0.6071428571428571,
+            "other": 0.39285714285714285,
+            "diff": 0.21428571428571425,
+            "accuracy": 0.6071428571428571,
+            "sensitivity": 0.6071428571428571,
+            "fpr": 0.39285714285714285,
+            "coverage": 0.5,
+            "ba": 0.6071428571428572,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape2-Tangkt.png": {
+        "means": {
+          "precision": 0.8148148148148148,
+          "other": 0.18518518518518517,
+          "diff": 0.6296296296296295,
+          "accuracy": 0.8148148148148148,
+          "sensitivity": 0.8148148148148148,
+          "fpr": 0.18518518518518517,
+          "coverage": 0.5,
+          "ba": 0.8148148148148149,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape2-Tangkt.png": {
+            "cm": [
+              22,
+              5,
+              5,
+              22
+            ],
+            "precision": 0.8148148148148148,
+            "other": 0.18518518518518517,
+            "diff": 0.6296296296296295,
+            "accuracy": 0.8148148148148148,
+            "sensitivity": 0.8148148148148148,
+            "fpr": 0.18518518518518517,
+            "coverage": 0.5,
+            "ba": 0.8148148148148149,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape3-wordpress.png": {
+        "means": {
+          "precision": 0.39285714285714285,
+          "other": 0.6071428571428571,
+          "diff": -0.21428571428571425,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.39285714285714285,
+          "fpr": 0.6071428571428571,
+          "coverage": 0.5,
+          "ba": 0.39285714285714285,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape3-wordpress.png": {
+            "cm": [
+              11,
+              17,
+              17,
+              11
+            ],
+            "precision": 0.39285714285714285,
+            "other": 0.6071428571428571,
+            "diff": -0.21428571428571425,
+            "accuracy": 0.39285714285714285,
+            "sensitivity": 0.39285714285714285,
+            "fpr": 0.6071428571428571,
+            "coverage": 0.5,
+            "ba": 0.39285714285714285,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night1-httpatmywindow.png": {
+        "means": {
+          "precision": 0.7777777777777778,
+          "other": 0.2222222222222222,
+          "diff": 0.5555555555555556,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.7777777777777778,
+          "fpr": 0.2222222222222222,
+          "coverage": 0.5,
+          "ba": 0.7777777777777777,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night1-httpatmywindow.png": {
+            "cm": [
+              21,
+              6,
+              6,
+              21
+            ],
+            "precision": 0.7777777777777778,
+            "other": 0.2222222222222222,
+            "diff": 0.5555555555555556,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.7777777777777778,
+            "fpr": 0.2222222222222222,
+            "coverage": 0.5,
+            "ba": 0.7777777777777777,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night2-conneva.png": {
+        "means": {
+          "precision": 0.75,
+          "other": 0.25,
+          "diff": 0.5,
+          "accuracy": 0.75,
+          "sensitivity": 0.75,
+          "fpr": 0.25,
+          "coverage": 0.5,
+          "ba": 0.75,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night2-conneva.png": {
+            "cm": [
+              21,
+              7,
+              7,
+              21
+            ],
+            "precision": 0.75,
+            "other": 0.25,
+            "diff": 0.5,
+            "accuracy": 0.75,
+            "sensitivity": 0.75,
+            "fpr": 0.25,
+            "coverage": 0.5,
+            "ba": 0.75,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night3-Hekm.png": {
+        "means": {
+          "precision": 0.14285714285714285,
+          "other": 0.8571428571428571,
+          "diff": -0.7142857142857142,
+          "accuracy": 0.14285714285714285,
+          "sensitivity": 0.14285714285714285,
+          "fpr": 0.8571428571428571,
+          "coverage": 0.5,
+          "ba": 0.14285714285714285,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night3-Hekm.png": {
+            "cm": [
+              4,
+              24,
+              24,
+              4
+            ],
+            "precision": 0.14285714285714285,
+            "other": 0.8571428571428571,
+            "diff": -0.7142857142857142,
+            "accuracy": 0.14285714285714285,
+            "sensitivity": 0.14285714285714285,
+            "fpr": 0.8571428571428571,
+            "coverage": 0.5,
+            "ba": 0.14285714285714285,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant1-Hekm.png": {
+        "means": {
+          "precision": 0.2857142857142857,
+          "other": 0.7142857142857143,
+          "diff": -0.4285714285714286,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.2857142857142857,
+          "fpr": 0.7142857142857143,
+          "coverage": 0.5,
+          "ba": 0.28571428571428564,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant1-Hekm.png": {
+            "cm": [
+              8,
+              20,
+              20,
+              8
+            ],
+            "precision": 0.2857142857142857,
+            "other": 0.7142857142857143,
+            "diff": -0.4285714285714286,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.2857142857142857,
+            "fpr": 0.7142857142857143,
+            "coverage": 0.5,
+            "ba": 0.28571428571428564,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant2-Kratz.png": {
+        "means": {
+          "precision": 0.4074074074074074,
+          "other": 0.5925925925925926,
+          "diff": -0.18518518518518517,
+          "accuracy": 0.4074074074074074,
+          "sensitivity": 0.4074074074074074,
+          "fpr": 0.5925925925925926,
+          "coverage": 0.5,
+          "ba": 0.40740740740740744,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant2-Kratz.png": {
+            "cm": [
+              11,
+              16,
+              16,
+              11
+            ],
+            "precision": 0.4074074074074074,
+            "other": 0.5925925925925926,
+            "diff": -0.18518518518518517,
+            "accuracy": 0.4074074074074074,
+            "sensitivity": 0.4074074074074074,
+            "fpr": 0.5925925925925926,
+            "coverage": 0.5,
+            "ba": 0.40740740740740744,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant3-Kratz.png": {
+        "means": {
+          "precision": 0.2857142857142857,
+          "other": 0.7142857142857143,
+          "diff": -0.4285714285714286,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.2857142857142857,
+          "fpr": 0.7142857142857143,
+          "coverage": 0.5,
+          "ba": 0.28571428571428564,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant3-Kratz.png": {
+            "cm": [
+              8,
+              20,
+              20,
+              8
+            ],
+            "precision": 0.2857142857142857,
+            "other": 0.7142857142857143,
+            "diff": -0.4285714285714286,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.2857142857142857,
+            "fpr": 0.7142857142857143,
+            "coverage": 0.5,
+            "ba": 0.28571428571428564,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant4-noaa.png": {
+        "means": {
+          "precision": 0.7142857142857143,
+          "other": 0.2857142857142857,
+          "diff": 0.4285714285714286,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7142857142857143,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.5,
+          "ba": 0.7142857142857144,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant4-noaa.png": {
+            "cm": [
+              20,
+              8,
+              8,
+              20
+            ],
+            "precision": 0.7142857142857143,
+            "other": 0.2857142857142857,
+            "diff": 0.4285714285714286,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7142857142857143,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.5,
+            "ba": 0.7142857142857144,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static1-Tangkt.png": {
+        "means": {
+          "precision": 0.8214285714285714,
+          "other": 0.17857142857142858,
+          "diff": 0.6428571428571428,
+          "accuracy": 0.8214285714285714,
+          "sensitivity": 0.8214285714285714,
+          "fpr": 0.17857142857142858,
+          "coverage": 0.5,
+          "ba": 0.8214285714285714,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static1-Tangkt.png": {
+            "cm": [
+              23,
+              5,
+              5,
+              23
+            ],
+            "precision": 0.8214285714285714,
+            "other": 0.17857142857142858,
+            "diff": 0.6428571428571428,
+            "accuracy": 0.8214285714285714,
+            "sensitivity": 0.8214285714285714,
+            "fpr": 0.17857142857142858,
+            "coverage": 0.5,
+            "ba": 0.8214285714285714,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static2-Tangkt.png": {
+        "means": {
+          "precision": 0.7777777777777778,
+          "other": 0.2222222222222222,
+          "diff": 0.5555555555555556,
+          "accuracy": 0.7777777777777778,
+          "sensitivity": 0.7777777777777778,
+          "fpr": 0.2222222222222222,
+          "coverage": 0.5,
+          "ba": 0.7777777777777777,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static2-Tangkt.png": {
+            "cm": [
+              21,
+              6,
+              6,
+              21
+            ],
+            "precision": 0.7777777777777778,
+            "other": 0.2222222222222222,
+            "diff": 0.5555555555555556,
+            "accuracy": 0.7777777777777778,
+            "sensitivity": 0.7777777777777778,
+            "fpr": 0.2222222222222222,
+            "coverage": 0.5,
+            "ba": 0.7777777777777777,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static3-Tangkt.png": {
+        "means": {
+          "precision": 0.5357142857142857,
+          "other": 0.4642857142857143,
+          "diff": 0.0714285714285714,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.5357142857142857,
+          "fpr": 0.4642857142857143,
+          "coverage": 0.5,
+          "ba": 0.5357142857142856,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static3-Tangkt.png": {
+            "cm": [
+              15,
+              13,
+              13,
+              15
+            ],
+            "precision": 0.5357142857142857,
+            "other": 0.4642857142857143,
+            "diff": 0.0714285714285714,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.5357142857142857,
+            "fpr": 0.4642857142857143,
+            "coverage": 0.5,
+            "ba": 0.5357142857142856,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "transportation1-tribune.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": 0.32142857142857145,
+          "diff": 0.35714285714285715,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.32142857142857145,
+          "coverage": 0.5,
+          "ba": 0.6785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation1-tribune.png": {
+            "cm": [
+              19,
+              9,
+              9,
+              19
+            ],
+            "precision": 0.6785714285714286,
+            "other": 0.32142857142857145,
+            "diff": 0.35714285714285715,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.32142857142857145,
+            "coverage": 0.5,
+            "ba": 0.6785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "transportation2-wikimedia.png": {
+        "means": {
+          "precision": 0.17857142857142858,
+          "other": 0.8214285714285714,
+          "diff": -0.6428571428571428,
+          "accuracy": 0.17857142857142858,
+          "sensitivity": 0.17857142857142858,
+          "fpr": 0.8214285714285714,
+          "coverage": 0.5,
+          "ba": 0.1785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation2-wikimedia.png": {
+            "cm": [
+              5,
+              23,
+              23,
+              5
+            ],
+            "precision": 0.17857142857142858,
+            "other": 0.8214285714285714,
+            "diff": -0.6428571428571428,
+            "accuracy": 0.17857142857142858,
+            "sensitivity": 0.17857142857142858,
+            "fpr": 0.8214285714285714,
+            "coverage": 0.5,
+            "ba": 0.1785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      }
+    },
+    "precision_n": 25,
+    "precision_ci": [
+      0.4583068783068783,
+      0.6338108465608464
+    ],
+    "other_n": 25,
+    "other_ci": [
+      0.36613756613756615,
+      0.5405833333333332
+    ],
+    "diff_n": 25,
+    "diff_ci": [
+      -0.08137566137566132,
+      0.2660343915343913
+    ],
+    "accuracy_n": 25,
+    "accuracy_ci": [
+      0.46021031746031743,
+      0.6333346560846559
+    ],
+    "sensitivity_n": 25,
+    "sensitivity_ci": [
+      0.4588875661375661,
+      0.6329113756613755
+    ],
+    "fpr_n": 25,
+    "fpr_ci": [
+      0.3680952380952381,
+      0.5418002645502643
+    ],
+    "coverage_n": 25,
+    "coverage_ci": [
+      0.5,
+      0.5
+    ],
+    "ba_n": 25,
+    "ba_ci": [
+      0.4583068783068783,
+      0.6328597883597882
+    ],
+    "prevalence_n": 25,
+    "prevalence_ci": [
+      0.5,
+      0.5
+    ]
+  },
+  "fade": {
+    "cm": [
+      378,
+      316,
+      316,
+      378
+    ],
+    "pooled": {
+      "precision": 0.5446685878962536,
+      "other": 0.4553314121037464,
+      "diff": 0.08933717579250722,
+      "accuracy": 0.5446685878962536,
+      "sensitivity": 0.5446685878962536,
+      "fpr": 0.4553314121037464,
+      "coverage": 0.5,
+      "ba": 0.5446685878962536,
+      "prevalence": 0.5
+    },
+    "macro": {
+      "precision": 0.5451322751322751,
+      "other": 0.45486772486772487,
+      "diff": 0.09026455026455027,
+      "accuracy": 0.5451322751322751,
+      "sensitivity": 0.5451322751322751,
+      "fpr": 0.45486772486772487,
+      "coverage": 0.5,
+      "ba": 0.5451322751322751,
+      "prevalence": 0.5
+    },
+    "cities": {
+      "animal1-finchester.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": 0.32142857142857145,
+          "diff": 0.35714285714285715,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.32142857142857145,
+          "coverage": 0.5,
+          "ba": 0.6785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal1-finchester.png": {
+            "cm": [
+              19,
+              9,
+              9,
+              19
+            ],
+            "precision": 0.6785714285714286,
+            "other": 0.32142857142857145,
+            "diff": 0.35714285714285715,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.32142857142857145,
+            "coverage": 0.5,
+            "ba": 0.6785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "animal2-finchester.png": {
+        "means": {
+          "precision": 0.8928571428571429,
+          "other": 0.10714285714285714,
+          "diff": 0.7857142857142858,
+          "accuracy": 0.8928571428571429,
+          "sensitivity": 0.8928571428571429,
+          "fpr": 0.10714285714285714,
+          "coverage": 0.5,
+          "ba": 0.8928571428571428,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "animal2-finchester.png": {
+            "cm": [
+              25,
+              3,
+              3,
+              25
+            ],
+            "precision": 0.8928571428571429,
+            "other": 0.10714285714285714,
+            "diff": 0.7857142857142858,
+            "accuracy": 0.8928571428571429,
+            "sensitivity": 0.8928571428571429,
+            "fpr": 0.10714285714285714,
+            "coverage": 0.5,
+            "ba": 0.8928571428571428,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture1-Hekm.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": 0.32142857142857145,
+          "diff": 0.35714285714285715,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.32142857142857145,
+          "coverage": 0.5,
+          "ba": 0.6785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture1-Hekm.png": {
+            "cm": [
+              19,
+              9,
+              9,
+              19
+            ],
+            "precision": 0.6785714285714286,
+            "other": 0.32142857142857145,
+            "diff": 0.35714285714285715,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.32142857142857145,
+            "coverage": 0.5,
+            "ba": 0.6785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture2-dailymail.png": {
+        "means": {
+          "precision": 0.5357142857142857,
+          "other": 0.4642857142857143,
+          "diff": 0.0714285714285714,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.5357142857142857,
+          "fpr": 0.4642857142857143,
+          "coverage": 0.5,
+          "ba": 0.5357142857142856,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture2-dailymail.png": {
+            "cm": [
+              15,
+              13,
+              13,
+              15
+            ],
+            "precision": 0.5357142857142857,
+            "other": 0.4642857142857143,
+            "diff": 0.0714285714285714,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.5357142857142857,
+            "fpr": 0.4642857142857143,
+            "coverage": 0.5,
+            "ba": 0.5357142857142856,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture3-Tarel.png": {
+        "means": {
+          "precision": 0.6296296296296297,
+          "other": 0.37037037037037035,
+          "diff": 0.2592592592592593,
+          "accuracy": 0.6296296296296297,
+          "sensitivity": 0.6296296296296297,
+          "fpr": 0.37037037037037035,
+          "coverage": 0.5,
+          "ba": 0.6296296296296298,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture3-Tarel.png": {
+            "cm": [
+              17,
+              10,
+              10,
+              17
+            ],
+            "precision": 0.6296296296296297,
+            "other": 0.37037037037037035,
+            "diff": 0.2592592592592593,
+            "accuracy": 0.6296296296296297,
+            "sensitivity": 0.6296296296296297,
+            "fpr": 0.37037037037037035,
+            "coverage": 0.5,
+            "ba": 0.6296296296296298,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "architecture4-Tangkt.png": {
+        "means": {
+          "precision": 0.35714285714285715,
+          "other": 0.6428571428571429,
+          "diff": -0.28571428571428575,
+          "accuracy": 0.35714285714285715,
+          "sensitivity": 0.35714285714285715,
+          "fpr": 0.6428571428571429,
+          "coverage": 0.5,
+          "ba": 0.35714285714285715,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "architecture4-Tangkt.png": {
+            "cm": [
+              10,
+              18,
+              18,
+              10
+            ],
+            "precision": 0.35714285714285715,
+            "other": 0.6428571428571429,
+            "diff": -0.28571428571428575,
+            "accuracy": 0.35714285714285715,
+            "sensitivity": 0.35714285714285715,
+            "fpr": 0.6428571428571429,
+            "coverage": 0.5,
+            "ba": 0.35714285714285715,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human1-Tangkt.png": {
+        "means": {
+          "precision": 0.7142857142857143,
+          "other": 0.2857142857142857,
+          "diff": 0.4285714285714286,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7142857142857143,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.5,
+          "ba": 0.7142857142857144,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human1-Tangkt.png": {
+            "cm": [
+              20,
+              8,
+              8,
+              20
+            ],
+            "precision": 0.7142857142857143,
+            "other": 0.2857142857142857,
+            "diff": 0.4285714285714286,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7142857142857143,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.5,
+            "ba": 0.7142857142857144,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human2-dzwww.png": {
+        "means": {
+          "precision": 0.7142857142857143,
+          "other": 0.2857142857142857,
+          "diff": 0.4285714285714286,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7142857142857143,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.5,
+          "ba": 0.7142857142857144,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human2-dzwww.png": {
+            "cm": [
+              20,
+              8,
+              8,
+              20
+            ],
+            "precision": 0.7142857142857143,
+            "other": 0.2857142857142857,
+            "diff": 0.4285714285714286,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7142857142857143,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.5,
+            "ba": 0.7142857142857144,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human3-Tangkt.png": {
+        "means": {
+          "precision": 0.2857142857142857,
+          "other": 0.7142857142857143,
+          "diff": -0.4285714285714286,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.2857142857142857,
+          "fpr": 0.7142857142857143,
+          "coverage": 0.5,
+          "ba": 0.28571428571428564,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human3-Tangkt.png": {
+            "cm": [
+              8,
+              20,
+              20,
+              8
+            ],
+            "precision": 0.2857142857142857,
+            "other": 0.7142857142857143,
+            "diff": -0.4285714285714286,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.2857142857142857,
+            "fpr": 0.7142857142857143,
+            "coverage": 0.5,
+            "ba": 0.28571428571428564,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "human4-onedayillflyaway.png": {
+        "means": {
+          "precision": 0.8518518518518519,
+          "other": 0.14814814814814814,
+          "diff": 0.7037037037037037,
+          "accuracy": 0.8518518518518519,
+          "sensitivity": 0.8518518518518519,
+          "fpr": 0.14814814814814814,
+          "coverage": 0.5,
+          "ba": 0.8518518518518519,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "human4-onedayillflyaway.png": {
+            "cm": [
+              23,
+              4,
+              4,
+              23
+            ],
+            "precision": 0.8518518518518519,
+            "other": 0.14814814814814814,
+            "diff": 0.7037037037037037,
+            "accuracy": 0.8518518518518519,
+            "sensitivity": 0.8518518518518519,
+            "fpr": 0.14814814814814814,
+            "coverage": 0.5,
+            "ba": 0.8518518518518519,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape1-Hekm.png": {
+        "means": {
+          "precision": 0.42857142857142855,
+          "other": 0.5714285714285714,
+          "diff": -0.14285714285714285,
+          "accuracy": 0.42857142857142855,
+          "sensitivity": 0.42857142857142855,
+          "fpr": 0.5714285714285714,
+          "coverage": 0.5,
+          "ba": 0.4285714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape1-Hekm.png": {
+            "cm": [
+              12,
+              16,
+              16,
+              12
+            ],
+            "precision": 0.42857142857142855,
+            "other": 0.5714285714285714,
+            "diff": -0.14285714285714285,
+            "accuracy": 0.42857142857142855,
+            "sensitivity": 0.42857142857142855,
+            "fpr": 0.5714285714285714,
+            "coverage": 0.5,
+            "ba": 0.4285714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape2-Tangkt.png": {
+        "means": {
+          "precision": 0.8518518518518519,
+          "other": 0.14814814814814814,
+          "diff": 0.7037037037037037,
+          "accuracy": 0.8518518518518519,
+          "sensitivity": 0.8518518518518519,
+          "fpr": 0.14814814814814814,
+          "coverage": 0.5,
+          "ba": 0.8518518518518519,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape2-Tangkt.png": {
+            "cm": [
+              23,
+              4,
+              4,
+              23
+            ],
+            "precision": 0.8518518518518519,
+            "other": 0.14814814814814814,
+            "diff": 0.7037037037037037,
+            "accuracy": 0.8518518518518519,
+            "sensitivity": 0.8518518518518519,
+            "fpr": 0.14814814814814814,
+            "coverage": 0.5,
+            "ba": 0.8518518518518519,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "landscape3-wordpress.png": {
+        "means": {
+          "precision": 0.7142857142857143,
+          "other": 0.2857142857142857,
+          "diff": 0.4285714285714286,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7142857142857143,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.5,
+          "ba": 0.7142857142857144,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "landscape3-wordpress.png": {
+            "cm": [
+              20,
+              8,
+              8,
+              20
+            ],
+            "precision": 0.7142857142857143,
+            "other": 0.2857142857142857,
+            "diff": 0.4285714285714286,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7142857142857143,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.5,
+            "ba": 0.7142857142857144,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night1-httpatmywindow.png": {
+        "means": {
+          "precision": 0.4444444444444444,
+          "other": 0.5555555555555556,
+          "diff": -0.11111111111111116,
+          "accuracy": 0.4444444444444444,
+          "sensitivity": 0.4444444444444444,
+          "fpr": 0.5555555555555556,
+          "coverage": 0.5,
+          "ba": 0.4444444444444444,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night1-httpatmywindow.png": {
+            "cm": [
+              12,
+              15,
+              15,
+              12
+            ],
+            "precision": 0.4444444444444444,
+            "other": 0.5555555555555556,
+            "diff": -0.11111111111111116,
+            "accuracy": 0.4444444444444444,
+            "sensitivity": 0.4444444444444444,
+            "fpr": 0.5555555555555556,
+            "coverage": 0.5,
+            "ba": 0.4444444444444444,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night2-conneva.png": {
+        "means": {
+          "precision": 0.8214285714285714,
+          "other": 0.17857142857142858,
+          "diff": 0.6428571428571428,
+          "accuracy": 0.8214285714285714,
+          "sensitivity": 0.8214285714285714,
+          "fpr": 0.17857142857142858,
+          "coverage": 0.5,
+          "ba": 0.8214285714285714,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night2-conneva.png": {
+            "cm": [
+              23,
+              5,
+              5,
+              23
+            ],
+            "precision": 0.8214285714285714,
+            "other": 0.17857142857142858,
+            "diff": 0.6428571428571428,
+            "accuracy": 0.8214285714285714,
+            "sensitivity": 0.8214285714285714,
+            "fpr": 0.17857142857142858,
+            "coverage": 0.5,
+            "ba": 0.8214285714285714,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "night3-Hekm.png": {
+        "means": {
+          "precision": 0.32142857142857145,
+          "other": 0.6785714285714286,
+          "diff": -0.35714285714285715,
+          "accuracy": 0.32142857142857145,
+          "sensitivity": 0.32142857142857145,
+          "fpr": 0.6785714285714286,
+          "coverage": 0.5,
+          "ba": 0.3214285714285714,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "night3-Hekm.png": {
+            "cm": [
+              9,
+              19,
+              19,
+              9
+            ],
+            "precision": 0.32142857142857145,
+            "other": 0.6785714285714286,
+            "diff": -0.35714285714285715,
+            "accuracy": 0.32142857142857145,
+            "sensitivity": 0.32142857142857145,
+            "fpr": 0.6785714285714286,
+            "coverage": 0.5,
+            "ba": 0.3214285714285714,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant1-Hekm.png": {
+        "means": {
+          "precision": 0.39285714285714285,
+          "other": 0.6071428571428571,
+          "diff": -0.21428571428571425,
+          "accuracy": 0.39285714285714285,
+          "sensitivity": 0.39285714285714285,
+          "fpr": 0.6071428571428571,
+          "coverage": 0.5,
+          "ba": 0.39285714285714285,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant1-Hekm.png": {
+            "cm": [
+              11,
+              17,
+              17,
+              11
+            ],
+            "precision": 0.39285714285714285,
+            "other": 0.6071428571428571,
+            "diff": -0.21428571428571425,
+            "accuracy": 0.39285714285714285,
+            "sensitivity": 0.39285714285714285,
+            "fpr": 0.6071428571428571,
+            "coverage": 0.5,
+            "ba": 0.39285714285714285,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant2-Kratz.png": {
+        "means": {
+          "precision": 0.5925925925925926,
+          "other": 0.4074074074074074,
+          "diff": 0.18518518518518517,
+          "accuracy": 0.5925925925925926,
+          "sensitivity": 0.5925925925925926,
+          "fpr": 0.4074074074074074,
+          "coverage": 0.5,
+          "ba": 0.5925925925925926,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant2-Kratz.png": {
+            "cm": [
+              16,
+              11,
+              11,
+              16
+            ],
+            "precision": 0.5925925925925926,
+            "other": 0.4074074074074074,
+            "diff": 0.18518518518518517,
+            "accuracy": 0.5925925925925926,
+            "sensitivity": 0.5925925925925926,
+            "fpr": 0.4074074074074074,
+            "coverage": 0.5,
+            "ba": 0.5925925925925926,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant3-Kratz.png": {
+        "means": {
+          "precision": 0.2857142857142857,
+          "other": 0.7142857142857143,
+          "diff": -0.4285714285714286,
+          "accuracy": 0.2857142857142857,
+          "sensitivity": 0.2857142857142857,
+          "fpr": 0.7142857142857143,
+          "coverage": 0.5,
+          "ba": 0.28571428571428564,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant3-Kratz.png": {
+            "cm": [
+              8,
+              20,
+              20,
+              8
+            ],
+            "precision": 0.2857142857142857,
+            "other": 0.7142857142857143,
+            "diff": -0.4285714285714286,
+            "accuracy": 0.2857142857142857,
+            "sensitivity": 0.2857142857142857,
+            "fpr": 0.7142857142857143,
+            "coverage": 0.5,
+            "ba": 0.28571428571428564,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "plant4-noaa.png": {
+        "means": {
+          "precision": 0.6785714285714286,
+          "other": 0.32142857142857145,
+          "diff": 0.35714285714285715,
+          "accuracy": 0.6785714285714286,
+          "sensitivity": 0.6785714285714286,
+          "fpr": 0.32142857142857145,
+          "coverage": 0.5,
+          "ba": 0.6785714285714286,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "plant4-noaa.png": {
+            "cm": [
+              19,
+              9,
+              9,
+              19
+            ],
+            "precision": 0.6785714285714286,
+            "other": 0.32142857142857145,
+            "diff": 0.35714285714285715,
+            "accuracy": 0.6785714285714286,
+            "sensitivity": 0.6785714285714286,
+            "fpr": 0.32142857142857145,
+            "coverage": 0.5,
+            "ba": 0.6785714285714286,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static1-Tangkt.png": {
+        "means": {
+          "precision": 0.03571428571428571,
+          "other": 0.9642857142857143,
+          "diff": -0.9285714285714286,
+          "accuracy": 0.03571428571428571,
+          "sensitivity": 0.03571428571428571,
+          "fpr": 0.9642857142857143,
+          "coverage": 0.5,
+          "ba": 0.035714285714285754,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static1-Tangkt.png": {
+            "cm": [
+              1,
+              27,
+              27,
+              1
+            ],
+            "precision": 0.03571428571428571,
+            "other": 0.9642857142857143,
+            "diff": -0.9285714285714286,
+            "accuracy": 0.03571428571428571,
+            "sensitivity": 0.03571428571428571,
+            "fpr": 0.9642857142857143,
+            "coverage": 0.5,
+            "ba": 0.035714285714285754,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static2-Tangkt.png": {
+        "means": {
+          "precision": 0.2222222222222222,
+          "other": 0.7777777777777778,
+          "diff": -0.5555555555555556,
+          "accuracy": 0.2222222222222222,
+          "sensitivity": 0.2222222222222222,
+          "fpr": 0.7777777777777778,
+          "coverage": 0.5,
+          "ba": 0.22222222222222227,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static2-Tangkt.png": {
+            "cm": [
+              6,
+              21,
+              21,
+              6
+            ],
+            "precision": 0.2222222222222222,
+            "other": 0.7777777777777778,
+            "diff": -0.5555555555555556,
+            "accuracy": 0.2222222222222222,
+            "sensitivity": 0.2222222222222222,
+            "fpr": 0.7777777777777778,
+            "coverage": 0.5,
+            "ba": 0.22222222222222227,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "static3-Tangkt.png": {
+        "means": {
+          "precision": 0.25,
+          "other": 0.75,
+          "diff": -0.5,
+          "accuracy": 0.25,
+          "sensitivity": 0.25,
+          "fpr": 0.75,
+          "coverage": 0.5,
+          "ba": 0.25,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "static3-Tangkt.png": {
+            "cm": [
+              7,
+              21,
+              21,
+              7
+            ],
+            "precision": 0.25,
+            "other": 0.75,
+            "diff": -0.5,
+            "accuracy": 0.25,
+            "sensitivity": 0.25,
+            "fpr": 0.75,
+            "coverage": 0.5,
+            "ba": 0.25,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "transportation1-tribune.png": {
+        "means": {
+          "precision": 0.7142857142857143,
+          "other": 0.2857142857142857,
+          "diff": 0.4285714285714286,
+          "accuracy": 0.7142857142857143,
+          "sensitivity": 0.7142857142857143,
+          "fpr": 0.2857142857142857,
+          "coverage": 0.5,
+          "ba": 0.7142857142857144,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation1-tribune.png": {
+            "cm": [
+              20,
+              8,
+              8,
+              20
+            ],
+            "precision": 0.7142857142857143,
+            "other": 0.2857142857142857,
+            "diff": 0.4285714285714286,
+            "accuracy": 0.7142857142857143,
+            "sensitivity": 0.7142857142857143,
+            "fpr": 0.2857142857142857,
+            "coverage": 0.5,
+            "ba": 0.7142857142857144,
+            "prevalence": 0.5
+          }
+        }
+      },
+      "transportation2-wikimedia.png": {
+        "means": {
+          "precision": 0.5357142857142857,
+          "other": 0.4642857142857143,
+          "diff": 0.0714285714285714,
+          "accuracy": 0.5357142857142857,
+          "sensitivity": 0.5357142857142857,
+          "fpr": 0.4642857142857143,
+          "coverage": 0.5,
+          "ba": 0.5357142857142856,
+          "prevalence": 0.5
+        },
+        "n": {
+          "precision": 1,
+          "other": 1,
+          "diff": 1,
+          "accuracy": 1,
+          "sensitivity": 1,
+          "fpr": 1,
+          "coverage": 1,
+          "ba": 1,
+          "prevalence": 1
+        },
+        "scenes": {
+          "transportation2-wikimedia.png": {
+            "cm": [
+              15,
+              13,
+              13,
+              15
+            ],
+            "precision": 0.5357142857142857,
+            "other": 0.4642857142857143,
+            "diff": 0.0714285714285714,
+            "accuracy": 0.5357142857142857,
+            "sensitivity": 0.5357142857142857,
+            "fpr": 0.4642857142857143,
+            "coverage": 0.5,
+            "ba": 0.5357142857142856,
+            "prevalence": 0.5
+          }
+        }
+      }
+    },
+    "precision_n": 25,
+    "precision_ci": [
+      0.45671825396825394,
+      0.6326468253968253
+    ],
+    "other_n": 25,
+    "other_ci": [
+      0.36915343915343923,
+      0.5458214285714285
+    ],
+    "diff_n": 25,
+    "diff_ci": [
+      -0.0920661375661376,
+      0.26349206349206356
+    ],
+    "accuracy_n": 25,
+    "accuracy_ci": [
+      0.45370370370370366,
+      0.6315886243386242
+    ],
+    "sensitivity_n": 25,
+    "sensitivity_ci": [
+      0.4545489417989418,
+      0.6324867724867724
+    ],
+    "fpr_n": 25,
+    "fpr_ci": [
+      0.3681997354497354,
+      0.5449748677248676
+    ],
+    "coverage_n": 25,
+    "coverage_ci": [
+      0.5,
+      0.5
+    ],
+    "ba_n": 25,
+    "ba_ci": [
+      0.45534391534391533,
+      0.6328055555555554
+    ],
+    "prevalence_n": 25,
+    "prevalence_ci": [
+      0.5,
+      0.5
+    ]
+  }
+}

@@ -4,6 +4,16 @@ Research code and frozen **aggregate** results for a small exploratory compariso
 
 **Release status:** first public, path-portable research release. The original results were produced with separately archived research scripts. In the original local environment, this CLI passed input-hash checks, CPU single-image N=1 inference and N=3 teacher generation, one CPU optimization step for each training recipe, and the five-image CLAHE metric check. The CPU result on NH20 test image 51 was 13.689 dB versus 13.683 dB in the original GPU run, reflecting a small cross-device difference. A complete 400-step run and clean-environment installation have **not yet been independently validated**. Do not treat frozen metrics as independently reproduced until you rerun and audit them. This repository contains no dataset images, output images, teacher arrays, model weights, or author-specific filesystem paths.
 
+## R2 reproducibility materials
+
+The [`r2/`](r2/README.md) directory provides the verification scripts, scalar records, and locked environments for revision 2:
+
+- **Locked environments with SHA-256 package hashes**: Windows x64 Conda specifications and pip hash locks for CPU (`r2/environment-cpu.yml`, `r2/win-py312.lock`), CUDA 13.0 (`r2/environment-cu130.yml`, `r2/win-cu130.lock`), and the isolated colour-adjustment environment (`r2/adjustments/env/`).
+- **Read-only numerical checks** (Python 3.12 standard library, no images or weights required): run `verify.py`, `check_training.py`, `check_added_tables.py`, `check_examples.py`, and `ffa/check.py` from `r2/`.
+- **Recorded diagnostics and summaries**: 1,200 training step errors and 40 target errors (`r2/training/`), 280 checkpoint parameter-gradient cosines, 70 native-to-512 rescored RTTS entries, exBeDDE and Waterloo IVC aggregate rating summaries, fitted controlled-adjustment threshold rules, and byte-verified per-image FFA-Net checks (`r2/ffa/`).
+
+No dataset images, derived output images, participant-level raw rating workbooks, or model weight files are redistributed in this repository. See [`r2/README.md`](r2/README.md) for full instructions and verification boundaries.
+
 ## R1 comparison materials
 
 The [R1 comparison archive](r1/comparison_outputs_r1.zip) contains the frozen data behind all manuscript figures and tables, the two quantitative figures, a SHA-256 inventory of the model outputs, and scripts for regenerating the figures and the additional experiments. See the [reproduction guide](r1/README.md) for the data, weights, commands and figure-to-file mapping. This revision adds a three-seed LPIPS coefficient sweep, a native-resolution comparison on ten RTTS images, a five-step teacher comparison and two 512-pixel visual risk cases.

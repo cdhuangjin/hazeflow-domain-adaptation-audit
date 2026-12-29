@@ -1,0 +1,10 @@
+name: isj-colour-operations
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.10
+  - pip=25.2
+  - pip:
+    - --require-hashes
+    - -r win-adjustments.lock

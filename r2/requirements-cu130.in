@@ -1,0 +1,17 @@
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+scipy==1.17.1
+scikit-image==0.26.0
+pillow==12.2.0
+matplotlib==3.10.9
+lpips==0.1.4
+brisque==0.2.0
+libsvm-official==3.37.0
+fade-python==1.0.0
+numba==0.66.0
+absl-py==2.5.1
+ml-collections==1.1.0
+einops==0.8.2
+torch==2.13.0+cu130
+torchvision==0.28.0+cu130
+

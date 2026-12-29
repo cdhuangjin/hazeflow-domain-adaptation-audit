@@ -1,0 +1,105 @@
+{
+  "baseline_n1": {
+    "n": 40,
+    "negative": 3,
+    "median_ratio": 0.4848250204524942,
+    "median_cos": 0.8663875827750052,
+    "mean_cos": 0.6528357971436414,
+    "negative_delta_vs_init": 0,
+    "median_delta_vs_init": 0.0,
+    "iqr": [
+      0.4165007902867711,
+      0.9500959604911794
+    ]
+  },
+  "pure_s17": {
+    "n": 40,
+    "negative": 17,
+    "median_ratio": 2.337742150659131,
+    "median_cos": 0.12103407411472865,
+    "mean_cos": 0.020220181807068874,
+    "negative_delta_vs_init": 35,
+    "median_delta_vs_init": -0.5868698912364592,
+    "iqr": [
+      -0.32776783466686177,
+      0.4914000842726633
+    ]
+  },
+  "pure_s42": {
+    "n": 40,
+    "negative": 12,
+    "median_ratio": 2.310579341527866,
+    "median_cos": 0.3636535062265883,
+    "mean_cos": 0.19552395090549396,
+    "negative_delta_vs_init": 31,
+    "median_delta_vs_init": -0.499573696890218,
+    "iqr": [
+      -0.18776217176773288,
+      0.621433149846556
+    ]
+  },
+  "pure_s2026": {
+    "n": 40,
+    "negative": 20,
+    "median_ratio": 2.145959603879282,
+    "median_cos": 0.05464437217390787,
+    "mean_cos": -0.04057897497348306,
+    "negative_delta_vs_init": 35,
+    "median_delta_vs_init": -0.6497144028662079,
+    "iqr": [
+      -0.5818312017355933,
+      0.45597572824708765
+    ]
+  },
+  "distill_s17": {
+    "n": 40,
+    "negative": 38,
+    "median_ratio": 0.7890963540094482,
+    "median_cos": -0.8861151428969359,
+    "mean_cos": -0.7549700798562335,
+    "negative_delta_vs_init": 40,
+    "median_delta_vs_init": -1.5373691575047648,
+    "iqr": [
+      -0.9286003712206075,
+      -0.742225484958389
+    ]
+  },
+  "distill_s42": {
+    "n": 40,
+    "negative": 35,
+    "median_ratio": 0.8681259848175584,
+    "median_cos": -0.8694444190074622,
+    "mean_cos": -0.6058396838629674,
+    "negative_delta_vs_init": 40,
+    "median_delta_vs_init": -1.358654209685589,
+    "iqr": [
+      -0.936247725991979,
+      -0.45868280749356727
+    ]
+  },
+  "distill_s2026": {
+    "n": 40,
+    "negative": 39,
+    "median_ratio": 0.8244424153155128,
+    "median_cos": -0.9022868087160144,
+    "mean_cos": -0.7580761499708967,
+    "negative_delta_vs_init": 40,
+    "median_delta_vs_init": -1.5244732395287302,
+    "iqr": [
+      -0.957737001395123,
+      -0.664784169551254
+    ]
+  },
+  "17": {
+    "median_distill_minus_pure": -0.8098079873194728,
+    "negative": 40
+  },
+  "42": {
+    "median_distill_minus_pure": -0.812493093347844,
+    "negative": 40
+  },
+  "2026": {
+    "median_distill_minus_pure": -0.6139640139543028,
+    "negative": 40
+  }
+}

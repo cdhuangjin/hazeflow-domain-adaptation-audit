@@ -1,0 +1,11 @@
+name: isj-r2-cu130
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12.10
+  - pip=25.2
+  - pip:
+    - --extra-index-url https://download.pytorch.org/whl/cu130
+    - --require-hashes
+    - -r win-cu130.lock
